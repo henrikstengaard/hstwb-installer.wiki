@@ -10,5 +10,5 @@
 | Description | Priority | Solution | 
 | --- | --- | --- |
 | Add support for adding directories for installation of extra content, eg. add directory containing EAB WHDLoad Games. | High | Adding directories with extra content for installation during install or self install mode could be seen as a package by HstWB Installer. An "hstwb_assigns.ini" file in root of the added directory would be the minimum requirement since this is needed to tell HstWB Installer where to install the extra content. |
-| Add check for both WinUAE x86 and x64 versions | Low | WinUAE x86 is detected and used by default. Configure WinUAE allows changing WinUAE path to select a different WinUAE path like WinUAE x64. | 
+| Add check for both WinUAE x86 and x64 versions | Low | WinUAE x86 is detected and used by default and will be updated to detect both x86 and x64 versions. Configure WinUAE allows changing WinUAE path to select a different WinUAE path like WinUAE x64. | 
 
