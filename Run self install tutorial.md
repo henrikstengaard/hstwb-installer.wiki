@@ -3,25 +3,112 @@ This tutorial describes step by step how to run self install in an emulator or o
 Self install can be run in following ways:
 
 1. HstWB Installer Setup: Switch to test mode and run installer.
-2. WinUAE: Start WinUAE using an A1200 configuration with HDF files and/or directories added.
-3. UAE4ARM: Start UAE4ARM using an A1200 configuration with HDF files and/or directories added.
-4. Real Amiga: Use 'Writing an image to CF/SD card using Win32DiskImager' tutorial and skip automated installation, which is only for emulators.
+2. Emulator: Start WinUAE, FS-UAE or similar Amiga emulator using an A1200 configuration with HDF files and/or directories added.
+3. Real Amiga: Use Write image to CF/SD card tutorial and skip to running self install.
 
-**Note: Running self install HDF images in emulator or on real Amiga requires Kickstart 3.1. Kickstart 3.0 will also work, but results in some errors removing assigns, which prevents self install to remove DH1:HstWBInstaller drawer using during installation process. It can be removed manually after completing self install.**
+## Prerequisites
 
-# Configuring emulator for automated installation
+Running self install has following prerequisites:
 
-Installation of Workbench 3.1, Kickstart roms and Amiga OS 3.9 can be automated, when running self install in an emulator.
+- Kickstart rom 3.1 or newer.
+- Workbench 3.1 adf files or floppy disks.
 
-To automate installation of Workbench 3.1, add a harddrive as directory in the emulator containing Workbench adf files.
-The harddrive directory must have device name "WORKBENCHDIR" without quotes.
-Users with Cloanto Amiga Forever installed can use the directory "c:\Users\Public\Documents\Amiga Files\Shared\adf", which contains Workbench 3.1 adf files self install will identify and use.
+## Ready-made configuration of emulator for installation
 
-To automate installation of Kickstart roms for WHDLoad, add a harddrive as directory in the emulator containing Kickstart rom files.
-The harddrive directory must have device name "KICKSTARTDIR" without quotes.
-Users with Cloanto Amiga Forever installed can use the directory "c:\Users\Public\Documents\Amiga Files\Shared\rom", which contains Kickstart rom files self install will identify and use.
+HstWB Installer builds ready-made configurations for WinUAE and FS-UAE emulators when running install or self install mode. These are written in the configured image directory and are configured to use image harddrives, Workbench 3.1 adf and Kickstart rom directories as configured in HstWB Installer.
 
-The example below describes how to do configure WinUAE for automated installation, but can be done with other emulators like FS-UAE or UAE4ARM adding harddrive directories with correct device names "WORKBENCHDIR" and "KICKSTARTDIR".
+If the image is moved to a different directory or another computer, then Install UAE Config scripts can be used to update and install WinUAE and FS-UAE emulators configuration files. Configuration files can also be updated manually by updating Kickstart rom file and harddrive directories.
+
+HstWB Installer writes following Install UAE Config scripts to image directory:
+
+- install_uae_config.cmd.
+- install_uae_config.command.
+- install_uae_config.desktop.
+- install_uae_config.ps1.
+- install_uae_config.py.
+- install_uae_config.sh.
+- install_uae_config_patch_only.cmd.
+- install_uae_config_patch_only.command.
+- install_uae_config_patch_only.desktop.
+- install_uae_config_patch_only.ps1.
+- install_uae_config_patch_only.py.
+- install_uae_config_patch_only.sh.
+
+Windows users can use following Install UAE Config scripts:
+
+- install_uae_config.cmd: Double-click from Windows Explorer or run from Command Prompt to patch and install WinUAE and FS-UAE configuration files.
+- install_uae_config_patch_only.cmd: Double-click from Windows Explorer or run from Command Prompt to patch WinUAE and FS-UAE configuration files.
+
+macOS users can use following Install UAE Config scripts:
+
+- install_uae_config.command: Double-click from macOS Finder to patch and install FS-UAE configuration files.
+- install_uae_config_patch_only.command: Double-click from macOS Finder to patch FS-UAE configuration files.
+
+Ubuntu users can use following Install UAE Config scripts:
+
+- install_uae_config.desktop: Double-click from Ubuntu Files to patch and install FS-UAE configuration files.
+- install_uae_config_patch_only.desktop: Double-click from Ubuntu Files to patch FS-UAE configuration files.
+
+Linux users can use following Install UAE Config scripts:
+
+- install_uae_config.sh: Run from terminal to patch and install FS-UAE configuration files.
+- install_uae_config_patch_only.sh: Run from terminal to patch FS-UAE configuration files.
+
+WinUAE users can double click `hstwb-installer.uae` configuration file in image directory and click Start to start the image without having to install it in WinUAE configuration directory.
+
+## Configuration of emulator for installation
+
+Installation of Workbench 3.1, Kickstart roms and Amiga OS 3.9 can be automated, when running self install in an emulator. This is required, if ready-made configuration files are not used.
+
+Following harddrive directories can be configured for installation:
+
+- WORKBENCHDIR: Harddrive directory with device name and volume label set to `WORKBENCHDIR` to automate installation of Workbench 3.1 from adf files.
+- KICKSTARTDIR: Harddrive directory with device name and volume label set to `KICKSTARTDIR` to automate installation of Kickstart roms for WHDLoad.
+- OS39DIR: Harddrive directory with device name and volume label set to `OS39DIR` to automate installation of Amiga OS 3.9 from iso and Boing Bag 1 & 2 from lha files.
+- USERPACKAGESDIR: Harddrive directory with device name and volume label set to `USERPACKAGESDIR` for installation of user packages.
+
+### Workbench 3.1
+
+Installation of Workbench 3.1 can be automated by add a harddrive as directory in the emulator containing Workbench 3.1 adf files. The harddrive directory must have device name and volume label set to `WORKBENCHDIR` for self installation to detect and use it for installation.
+
+HstWB Installer supports following Workbench 3.1 adf files:
+
+- Cloanto Amiga Forever 2016 & 7 Plus Edition or better.
+- Dumps of original floppy disks.
+
+Users with Cloanto Amiga Forever installed can use the directory `c:\Users\Public\Documents\Amiga Files\Shared\adf`, which contains following Workbench 3.1 adf files:
+
+- amiga-os-310-extras.adf: Workbench 3.1 Extras Disk.
+- amiga-os-310-fonts.adf: Workbench 3.1 Fonts Disk.
+- amiga-os-310-install.adf: Workbench 3.1 Install Disk.
+- amiga-os-310-locale.adf: Workbench 3.1 Locale Disk.
+- amiga-os-310-storage.adf: Workbench 3.1 Storage Disk.
+- amiga-os-310-workbench.adf: Workbench 3.1 Workbench Disk.
+
+### Kickstart roms
+
+Installation of Kickstart roms for WHDLoad can be automated by add a harddrive as directory in the emulator containing Kickstart rom files. The harddrive directory must have device name and volume label set to `KICKSTARTDIR` for self installation to detect and use it for installation.
+
+HstWB Installer supports following Kickstart rom files:
+
+- Cloanto Amiga Forever 2016 & 7 Plus Edition or better.
+- Dumps of original Kickstart roms.
+
+Users with Cloanto Amiga Forever installed can use the directory `c:\Users\Public\Documents\Amiga Files\Shared\rom`, which contains following Kickstart rom files:
+
+- amiga-os-120.rom: Kickstart 1.2 (33.180) (A500) Rom.
+- amiga-os-130.rom: Kickstart 1.3 (34.5) (A500) Rom.
+- amiga-os-310-a600.rom: Kickstart 3.1 (40.063) (A600) Rom.
+- amiga-os-310-a1200.rom: Kickstart 3.1 (40.068) (A1200) Rom.
+- amiga-os-310-a4000.rom: Kickstart 3.1 (40.068) (A4000) Rom.
+
+### Amiga OS 3.9
+
+TODO
+
+### User packages
+
+TODO
 
 **1. Start WinUAE**
 
@@ -74,7 +161,7 @@ Verify WinUAE has image HDF files and/or directories added together with "WORKBE
 
 Click "Reset" to reset emulator, which will make self install detect added harddrive directories for automated installation.
 
-#### Running self install
+## Running self install
 
 **1. Start self install**.
 
