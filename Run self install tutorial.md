@@ -1,5 +1,3 @@
-# Run self install tutorial
-
 This tutorial describes step by step how to run self install in an emulator or on real Amiga.
 
 Self install can be run in following ways:
@@ -11,11 +9,11 @@ Self install can be run in following ways:
 
 **Note: Running self install HDF images in emulator or on real Amiga requires Kickstart 3.1. Kickstart 3.0 will also work, but results in some errors removing assigns, which prevents self install to remove DH1:HstWBInstaller drawer using during installation process. It can be removed manually after completing self install.**
 
-## Configuring emulator for automated installation of Workbench and Kickstart roms
+# Configuring emulator for automated installation
 
-Installation of Workbench and Kickstart roms can be automated, when running self install in an emulator.
+Installation of Workbench 3.1, Kickstart roms and Amiga OS 3.9 can be automated, when running self install in an emulator.
 
-To automate installation of Workbench, add a harddrive as directory in the emulator containing Workbench adf files.
+To automate installation of Workbench 3.1, add a harddrive as directory in the emulator containing Workbench adf files.
 The harddrive directory must have device name "WORKBENCHDIR" without quotes.
 Users with Cloanto Amiga Forever installed can use the directory "c:\Users\Public\Documents\Amiga Files\Shared\adf", which contains Workbench 3.1 adf files self install will identify and use.
 
@@ -235,4 +233,3 @@ Package installation is complete and the system is ready to use. It will wait 10
 Press enter to continue system reboot in 10 seconds.
 
 ![run_self_install_22.png](screenshots/run_self_install_22.png?raw=true)
-
