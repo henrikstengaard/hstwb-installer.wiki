@@ -85,6 +85,10 @@ Users with Cloanto Amiga Forever installed can use the directory `c:\Users\Publi
 - amiga-os-310-storage.adf: Workbench 3.1 Storage Disk.
 - amiga-os-310-workbench.adf: Workbench 3.1 Workbench Disk.
 
+Example of Cloanto Amiga Forever shared adf added as a directory with device name and volume label set to `WORKBENCHDIR` to automate installation of Workbench 3.1:
+
+![self_install_winuae_workbenchdir.png](screenshots/self_install_winuae_workbenchdir.png?raw=true)
+
 ### Kickstart roms
 
 Installation of Kickstart roms for WHDLoad can be automated by add a harddrive as directory in the emulator containing Kickstart rom files. The harddrive directory must have device name and volume label set to `KICKSTARTDIR` for self installation to detect and use it for installation.
@@ -102,13 +106,21 @@ Users with Cloanto Amiga Forever installed can use the directory `c:\Users\Publi
 - amiga-os-310-a1200.rom: Kickstart 3.1 (40.068) (A1200) Rom.
 - amiga-os-310-a4000.rom: Kickstart 3.1 (40.068) (A4000) Rom.
 
+Example of Cloanto Amiga Forever shared rom added as a directory with device name and volume label set to `KICKSTARTDIR` to automate installation of Kickstart roms for WHDLoad:
+
+![self_install_winuae_kickstartdir.png](screenshots/self_install_winuae_kickstartdir.png?raw=true)
+
 ### Amiga OS 3.9
 
-TODO
+Example of `C:\Temp\OS39` added as a directory with device name and volume label set to `OS39DIR` to automate installation of Amiga OS 3.9:
+
+![self_install_winuae_os39dir.png](screenshots/self_install_winuae_os39dir.png?raw=true)
 
 ### User packages
 
-TODO
+Example of `C:\Temp\UserPackages` added as a directory with device name and volume label set to `USERPACKAGESDIR` for installation of user packages:
+
+![self_install_winuae_userpackagesdir.png](screenshots/self_install_winuae_userpackagesdir.png?raw=true)
 
 **1. Start WinUAE**
 
