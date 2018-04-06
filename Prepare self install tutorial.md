@@ -112,22 +112,58 @@ Example of Cloanto Amiga Forever shared rom added as a directory with device nam
 
 ### Amiga OS 3.9
 
+Installation of Amiga OS 3.9 an be automated by adding a harddrive as directory in the emulator containing Amiga OS 3.9 files. The harddrive directory must have device name and volume label set to `OS39DIR` for self installation to detect and use it for installation.
+
+HstWB Installer supports following Amiga OS 3.9 files:
+
+- Amiga OS 3.9 iso file created from Amiga OS 3.9 cd-rom.
+- Boing Bag 1 and 2 lha files.
+
+Amiga OS 3.9 files must have the following filenames (case insensitive):
+
+- AmigaOS3.9.iso: Amiga OS 3.9 iso file for automated installation of Amiga OS 3.9.
+- BoingBag39-1.lha: Boing Bag 1 for automated installation of Amiga OS 3.9.
+- BoingBag39-2.lha: Boing Bag 2 for automated installation of Amiga OS 3.9.
+
 Example of `C:\Temp\OS39` added as a directory with device name and volume label set to `OS39DIR` to automate installation of Amiga OS 3.9:
 
 ![self_install_winuae_os39dir.png](screenshots/self_install_winuae_os39dir.png?raw=true)
 
 ### User packages
 
+User packages can be installed by adding a harddrive as directory in the emulator containing user packages. The harddrive directory must have device name and volume label set to `USERPACKAGESDIR` for self installation to detect and use it for installation.
+
+HstWB Installer user packages supports installation of following:
+
+-  EAB WHDLoad Packs v3.0.
+
+Download and prepare EAB WHDLoad Packs v3.0 with following steps:
+
+**Recently changed, follow post at http://eab.abime.net/project-eab-file-server/68704-updated-whdload-demos-games-pack.html to download EAB WHDLoad Packs.**
+
+1. ~~Open a browser and search for "eab file server" to find ftp connection details on EAB forum page.~~
+2. ~~Download and install FileZilla from https://filezilla-project.org or use similar ftp client.~~
+3. ~~Start ftp client and connect to EAB file server using ftp connection details from EAB forum page. **Limit the number of simultaneous connections to 1 due to restrictions on EAB file server otherwise it will return 530 errors.**~~
+4. ~~Change remote directory to "/Commodore_Amiga/WHDLoad_Packs/".~~
+5. ~~Download remote directories "Demos_WHDLoad", "Games_WHDLoad", "Games_WHDLoad_AGA" and "Games_WHDLoad_UnpackOnAmiga" to a local directory e.g. "C:\Temp\EAB WHDLoad Packs v3.0".~~
+6. ~~Download and install WinRAR from https://https://www.rarlab.com or use similar compression tool to uncompress rar archives.~~
+7. ~~Extract .rar files in directories "Demos_WHDLoad", "Games_WHDLoad", "Games_WHDLoad_AGA".~~
+8. ~~Copy extracted directories "Demos_WHDLoad", "Games_WHDLoad", "Games_WHDLoad_AGA" and "Games_WHDLoad_UnpackOnAmiga" to user packages directory e.g. "C:\Temp\UserPackages"~~.
+9. ~~Copy file "MusicBox_v1.0_Exodus.lha" from e.g. "C:\Temp\UserPackages\Games_WHDLoad_UnpackOnAmiga" to "C:\Temp\UserPackages\Demos_WHDLoad_UnpackOnAmiga".~~
+
 Example of `C:\Temp\UserPackages` added as a directory with device name and volume label set to `USERPACKAGESDIR` for installation of user packages:
 
 ![self_install_winuae_userpackagesdir.png](screenshots/self_install_winuae_userpackagesdir.png?raw=true)
+
+## Configuration of WinUAE for installation
 
 **1. Start WinUAE**
 
 Configure harddrive directories for WinUAE in following ways:
 
-1. Using HstWB Installer test mode press F12 after WinUAE is launched to configure harddrive directories.
-2. Manually start WinUAE and use own configuration with image HDF files and/or harddrive directories added.
+1. Double-click "hstwb-installer.uae" configuration file in image directory to start WinUAE and configure harddrive directories.
+2. Use HstWB Installer in test mode with WinUAE emulator and press F12 after WinUAE is started to configure harddrive directories.
+3. Manually start WinUAE and use own configuration and configure harddrive directories.
 
 **2. Configure harddrive directories**
 
@@ -143,7 +179,7 @@ Enter "WORKBENCHDIR" in device name and volume label textboxes.
 
 Uncheck "Read/Write" and "Bootable" checkboxes.
 
-Click "Select Directory" and select directory "c:\Users\Public\Documents\Amiga Files\Shared\adf".
+Click "Select Directory" and select directory e.g. "c:\Users\Public\Documents\Amiga Files\Shared\adf" with Workbench 3.1 adf files.
 
 Click "OK" to add the directory as a harddrive.
 
@@ -157,18 +193,48 @@ Enter "KICKSTARTDIR" in device name and volume label textboxes.
 
 Uncheck "Read/Write" and "Bootable" checkboxes.
 
-Click "Select Directory" and select directory "c:\Users\Public\Documents\Amiga Files\Shared\rom".
+Click "Select Directory" and select directory e.g. "c:\Users\Public\Documents\Amiga Files\Shared\rom" with Kickstart rom files.
 
 Click "OK" to add the directory as a harddrive.
 
 ![self_install_winuae_kickstartdir.png](screenshots/self_install_winuae_kickstartdir.png?raw=true)
 
-**5. Verify configured harddrives**
+**5. Add OS39DIR harddrive directory**
 
-Verify WinUAE has image HDF files and/or directories added together with "WORKBENCHDIR" and "KICKSTARTDIR" directory harddrives.
+Click "Add Directory or Archive".
+
+Enter "OS39DIR" in device name and volume label textboxes.
+
+Check "Read/Write" and uncheck "Bootable" checkboxes.
+
+**Read/Write must be checked as Amiga filedisk.device and AmiCDFS used for mounting iso file requires write access.**
+
+Click "Select Directory" and select directory e.g. "C:\Temp\OS39" with Amiga OS 3.9 files.
+
+Click "OK" to add the directory as a harddrive.
+
+![self_install_winuae_os39dir.png](screenshots/self_install_winuae_os39dir.png?raw=true)
+
+**6. Add USERPACKAGESDIR harddrive directory**
+
+Click "Add Directory or Archive".
+
+Enter "USERPACKAGESDIR" in device name and volume label textboxes.
+
+Uncheck "Read/Write" and "Bootable" checkboxes.
+
+Click "Select Directory" and select directory e.g. "C:\Temp\UserPackages" with user packages.
+
+Click "OK" to add the directory as a harddrive.
+
+![self_install_winuae_userpackagesdir.png](screenshots/self_install_winuae_userpackagesdir.png?raw=true)
+
+**7. Verify configured harddrives**
+
+Verify WinUAE has image HDF files and/or directories added together with "WORKBENCHDIR", "KICKSTARTDIR", "OS39DIR" and "USERPACKAGESDIR" directory harddrives.
 
 ![self_install_winuae_harddrives_done.png](screenshots/self_install_winuae_harddrives_done.png?raw=true)
 
-**6. Reset WinUAE**
+**8. Reset WinUAE**
 
-Click "Reset" to reset emulator, which will make self install detect added harddrive directories for automated installation.
+Click "Reset" to reset WinUAE emulator, which will make self install detect added harddrive directories for automated installation.
