@@ -1,22 +1,40 @@
 This tutorial describes step by step how to run self install in an emulator or on real Amiga.
 
-## Start self install image
+Self install can be run in following ways:
 
-**1. Start self install**.
+1. HstWB Installer: Start HstWB Installer, load self install image, switch installer mode to test and run installer.
+2. Emulator: Start WinUAE, FS-UAE or similar Amiga emulator using an A1200 configuration with self install image added.
+3. Real Amiga: Write self install image to CF/SD card or harddrive and install in Amiga.
 
-Start self install image either an emulator or on real Amiga.
+## Running self install image
 
-![run_self_install_1.png](screenshots/run_self_install_1.png?raw=true)
+**1. Welcome**.
 
-**2. Insert Workbench 3.1 disk**
+Booting the self install image will show HstWB Installer welcome message.
 
-Installation process will automatically detect and use DF0:, DF1:, DF2: or DF3: containing required Workbench 3.1 disk.
+![run_self_install_welcome.png](screenshots/run_self_install_welcome.png?raw=true)
 
-Insert required Workbench 3.1 disk in any floppy device and press enter to continue installation process.
+**2. Workbench system files**
 
-![run_self_install_2.png](screenshots/run_self_install_2.png?raw=true)
+Workbench system files are required for installation process and they will automatically be loaded either from Amiga OS 3.9 cd-rom, Workbench 3.1 adf file or floppy disk.
 
-![run_self_install_3.png](screenshots/run_self_install_3.png?raw=true)
+For loading Workbench 3.1 system files from floppy disk, the installation process will automatically detect and use DF0:, DF1:, DF2: or DF3: containing required Workbench 3.1.
+
+![run_self_install_system_files.png](screenshots/run_self_install_system_files.png?raw=true)
+
+Example of Workbench system files automatically loaded from Amiga CD 3.9 inserted in cd-rom drive CD0:.
+
+![run_self_install_system_files_cd.png](screenshots/run_self_install_system_files_cd.png?raw=true)
+
+Example of Workbench system files automatically loaded from Workbench 3.1 adf file in added harddrive directory WORKBENCHDIR:.
+
+![run_self_install_system_files_adf.png](screenshots/run_self_install_system_files_adf.png?raw=true)
+
+Example of Workbench system files loaded from Workbench 3.1 floppy disk inserted in DF0:.
+
+![run_self_install_system_files_disk1.png](screenshots/run_self_install_system_files_disk1.png?raw=true)
+
+![run_self_install_system_files_disk2.png](screenshots/run_self_install_system_files_disk2.png?raw=true)
 
 **3. Patch installation**
 
