@@ -13,7 +13,7 @@ Running self install has following prerequisites:
 - Kickstart rom 3.1 or newer.
 - Workbench 3.1 adf files or floppy disks.
 
-## Ready-made configuration of emulator for installation
+## Ready-made configuration of emulator for self install
 
 HstWB Installer builds ready-made configurations for WinUAE and FS-UAE emulators when running install or self install mode. These are written in the configured image directory and are configured to use image harddrives, Workbench 3.1 adf and Kickstart rom directories as configured in HstWB Installer.
 
@@ -56,7 +56,7 @@ Linux users can use following Install UAE Config scripts:
 
 WinUAE users can double click `hstwb-installer.uae` configuration file in image directory and click Start to start the image without having to install it in WinUAE configuration directory.
 
-## Configuration of emulator for installation
+## Configuration of emulator for self install
 
 Installation of Workbench 3.1, Kickstart roms and Amiga OS 3.9 can be automated, when running self install in an emulator. This is required, if ready-made configuration files are not used.
 
@@ -70,6 +70,10 @@ Following harddrive directories can be configured for installation:
 ### Workbench 3.1
 
 Installation of Workbench 3.1 can be automated by add a harddrive as directory in the emulator containing Workbench 3.1 adf files. The harddrive directory must have device name and volume label set to `WORKBENCHDIR` for self installation to detect and use it for installation.
+
+Example of Cloanto Amiga Forever shared adf added as a directory with device name and volume label set to `WORKBENCHDIR` to automate installation of Workbench 3.1:
+
+![self_install_winuae_workbenchdir.png](screenshots/self_install_winuae_workbenchdir.png?raw=true)
 
 HstWB Installer supports following Workbench 3.1 adf files:
 
@@ -85,13 +89,13 @@ Users with Cloanto Amiga Forever installed can use the directory `c:\Users\Publi
 - amiga-os-310-storage.adf: Workbench 3.1 Storage Disk.
 - amiga-os-310-workbench.adf: Workbench 3.1 Workbench Disk.
 
-Example of Cloanto Amiga Forever shared adf added as a directory with device name and volume label set to `WORKBENCHDIR` to automate installation of Workbench 3.1:
-
-![self_install_winuae_workbenchdir.png](screenshots/self_install_winuae_workbenchdir.png?raw=true)
-
 ### Kickstart roms
 
 Installation of Kickstart roms for WHDLoad can be automated by add a harddrive as directory in the emulator containing Kickstart rom files. The harddrive directory must have device name and volume label set to `KICKSTARTDIR` for self installation to detect and use it for installation.
+
+Example of Cloanto Amiga Forever shared rom added as a directory with device name and volume label set to `KICKSTARTDIR` to automate installation of Kickstart roms for WHDLoad:
+
+![self_install_winuae_kickstartdir.png](screenshots/self_install_winuae_kickstartdir.png?raw=true)
 
 HstWB Installer supports following Kickstart rom files:
 
@@ -99,20 +103,22 @@ HstWB Installer supports following Kickstart rom files:
 - Dumps of original Kickstart roms.
 
 Users with Cloanto Amiga Forever installed can use the directory `c:\Users\Public\Documents\Amiga Files\Shared\rom`, which contains following Kickstart rom files:
-
+ja 
 - amiga-os-120.rom: Kickstart 1.2 (33.180) (A500) Rom.
 - amiga-os-130.rom: Kickstart 1.3 (34.5) (A500) Rom.
 - amiga-os-310-a600.rom: Kickstart 3.1 (40.063) (A600) Rom.
 - amiga-os-310-a1200.rom: Kickstart 3.1 (40.068) (A1200) Rom.
 - amiga-os-310-a4000.rom: Kickstart 3.1 (40.068) (A4000) Rom.
 
-Example of Cloanto Amiga Forever shared rom added as a directory with device name and volume label set to `KICKSTARTDIR` to automate installation of Kickstart roms for WHDLoad:
-
-![self_install_winuae_kickstartdir.png](screenshots/self_install_winuae_kickstartdir.png?raw=true)
-
 ### Amiga OS 3.9
 
-Installation of Amiga OS 3.9 an be automated by adding a harddrive as directory in the emulator containing Amiga OS 3.9 files. The harddrive directory must have device name and volume label set to `OS39DIR` for self installation to detect and use it for installation.
+Installation of Amiga OS 3.9 can be automated by adding a harddrive as directory in the emulator containing Amiga OS 3.9 files. The harddrive directory must have device name and volume label set to `OS39DIR` for self installation to detect and use it for installation.
+
+Configuring and installing Amiga OS 3.9 is optional and can be skipped, if Amiga Os 3.9 doesn't apply to the self install being prepared.
+
+Example of `C:\Temp\OS39` added as a directory with device name and volume label set to `OS39DIR` to automate installation of Amiga OS 3.9:
+
+![self_install_winuae_os39dir.png](screenshots/self_install_winuae_os39dir.png?raw=true)
 
 HstWB Installer supports following Amiga OS 3.9 files:
 
@@ -125,37 +131,73 @@ Amiga OS 3.9 files must have the following filenames (case insensitive):
 - BoingBag39-1.lha: Boing Bag 1 for automated installation of Amiga OS 3.9.
 - BoingBag39-2.lha: Boing Bag 2 for automated installation of Amiga OS 3.9.
 
-Example of `C:\Temp\OS39` added as a directory with device name and volume label set to `OS39DIR` to automate installation of Amiga OS 3.9:
-
-![self_install_winuae_os39dir.png](screenshots/self_install_winuae_os39dir.png?raw=true)
-
 ### User packages
 
 User packages can be installed by adding a harddrive as directory in the emulator containing user packages. The harddrive directory must have device name and volume label set to `USERPACKAGESDIR` for self installation to detect and use it for installation.
 
-HstWB Installer user packages supports installation of following:
-
--  EAB WHDLoad Packs v3.0.
-
-Download and prepare EAB WHDLoad Packs v3.0 with following steps:
-
-**Recently changed, follow post at http://eab.abime.net/project-eab-file-server/68704-updated-whdload-demos-games-pack.html to download EAB WHDLoad Packs.**
-
-1. ~~Open a browser and search for "eab file server" to find ftp connection details on EAB forum page.~~
-2. ~~Download and install FileZilla from https://filezilla-project.org or use similar ftp client.~~
-3. ~~Start ftp client and connect to EAB file server using ftp connection details from EAB forum page. **Limit the number of simultaneous connections to 1 due to restrictions on EAB file server otherwise it will return 530 errors.**~~
-4. ~~Change remote directory to "/Commodore_Amiga/WHDLoad_Packs/".~~
-5. ~~Download remote directories "Demos_WHDLoad", "Games_WHDLoad", "Games_WHDLoad_AGA" and "Games_WHDLoad_UnpackOnAmiga" to a local directory e.g. "C:\Temp\EAB WHDLoad Packs v3.0".~~
-6. ~~Download and install WinRAR from https://https://www.rarlab.com or use similar compression tool to uncompress rar archives.~~
-7. ~~Extract .rar files in directories "Demos_WHDLoad", "Games_WHDLoad", "Games_WHDLoad_AGA".~~
-8. ~~Copy extracted directories "Demos_WHDLoad", "Games_WHDLoad", "Games_WHDLoad_AGA" and "Games_WHDLoad_UnpackOnAmiga" to user packages directory e.g. "C:\Temp\UserPackages"~~.
-9. ~~Copy file "MusicBox_v1.0_Exodus.lha" from e.g. "C:\Temp\UserPackages\Games_WHDLoad_UnpackOnAmiga" to "C:\Temp\UserPackages\Demos_WHDLoad_UnpackOnAmiga".~~
+Configuring and installing user packages is optional and can be skipped, if user packages doesn't apply to the self install being prepared.
 
 Example of `C:\Temp\UserPackages` added as a directory with device name and volume label set to `USERPACKAGESDIR` for installation of user packages:
 
 ![self_install_winuae_userpackagesdir.png](screenshots/self_install_winuae_userpackagesdir.png?raw=true)
 
-## Configuration of WinUAE for installation
+HstWB Installer user packages supports installation of following:
+
+-  EAB WHDLoad Packs.
+
+#### Download EAB WHDLoad Packs
+
+Download and prepare EAB WHDLoad Packs with following steps:
+
+1. Open a browser and search for "eab file server" to find ftp connection details on EAB forum page.
+2. Download and install FileZilla from https://filezilla-project.org or use similar ftp client.
+3. Start ftp client and connect to EAB file server using ftp connection details from EAB forum page. **Limit the number of simultaneous connections to 1 due to restrictions on EAB file server otherwise it will return 530 errors.**
+4. Change remote directory to "/Commodore_Amiga/Retroplay/".
+5. Download remote directories to user packages directory e.g. "C:\Temp\UserPackages":
+   1. `Commodore_Amiga_-_WHDLoad_-_Demos`.
+   2. `Commodore_Amiga_-_WHDLoad_-_Games`.
+   3. `Commodore_Amiga_-_WHDLoad_-_Games_(Beta_&_Unreleased)`.
+
+Example of EAB WHDLoad Packs downloaded to user packages directory e.g. "C:\Temp\UserPackages":
+
+![eab_whdload_packs_downloaded.png](screenshots/eab_whdload_packs_downloaded.png?raw=true)
+
+#### Prepare and run Build EAB WHDLoad Install
+
+Build EAB WHDLoad Install script finds .lha and lzx files for each EAB WHDLoad Pack directory and build an install script supported by HstWB Installer. From the naming convention used in filenames it detects hardware (AGA, CD32, CDTV, OCS), language (EN, DE, DE, IT, SE, PL, ES, CZ, DK, FI, GR, CV) and builds a menu to select which hardware and language versions to install.
+
+Prepare and run Build EAB WHDLoad Install with following steps:
+
+1. Rename directories in user packages directory e.g. "C:\Temp\UserPackages":
+   1. `Commodore_Amiga_-_WHDLoad_-_Demos` to `eab-whdload-demos`.
+   2. `Commodore_Amiga_-_WHDLoad_-_Games` to `eab-whdload-games`.
+   3. `Commodore_Amiga_-_WHDLoad_-_Games_(Beta_&_Unreleased)` to `eab-whdload-games_beta`.
+2. Copy all files from HstWB Installer `Support\User Packages` to user packages directory e.g. "C:\Temp\UserPackages".
+
+Example of EAB WHDLoad Packs prepared in user packages directory e.g. "C:\Temp\UserPackages":
+
+![eab_whdload_packs_prepared.png](screenshots/eab_whdload_packs_prepared.png?raw=true)
+
+Run Build EAB WHDLoad Install script depending on platform used to prepare self install:
+
+1. Windows: Open user packages directory e.g. "C:\Temp\UserPackages" in Windows Explorer and double-click `build_eab_whdload_install.cmd`.
+2. macOS: Open user packages directory e.g. "C:\Temp\UserPackages" in Finder and double-click `build_eab_whdload_install.command`.
+3. Ubuntu: Open user packages directory e.g. "/media/usb/userpackages" in Ubuntu Files and double-click `Build EAB WHDLoad Install`.
+4. Linux: Open terminal and change directory to user packages directory e.g. "/media/usb/userpackages" and type `./build_eab_whdload_install.sh` and press enter.
+
+Example of running Build EAB WHDLoad Install script on Windows by double-clicking `build_eab_whdload_install.cmd` in Windows Explorer:
+
+![build_eab_whdload_install_windows.png](screenshots/build_eab_whdload_install_windows.png?raw=true)
+
+Example of running Build EAB WHDLoad Install script on macOS by double-clicking `build_eab_whdload_install.command` in Finder:
+
+![build_eab_whdload_install_macos.png](screenshots/build_eab_whdload_install_macos.png?raw=true)
+
+Example of running Build EAB WHDLoad Install script on Ubuntu by double-clicking `Build EAB WHDLoad Install` in Ubuntu Files:
+
+![build_eab_whdload_install_ubuntu.png](screenshots/build_eab_whdload_install_ubuntu.png?raw=true)
+
+## Configuration of WinUAE for self install
 
 **1. Start WinUAE**
 
