@@ -103,7 +103,7 @@ HstWB Installer supports following Kickstart rom files:
 - Dumps of original Kickstart roms.
 
 Users with Cloanto Amiga Forever installed can use the directory `c:\Users\Public\Documents\Amiga Files\Shared\rom`, which contains following Kickstart rom files:
-ja 
+
 - amiga-os-120.rom: Kickstart 1.2 (33.180) (A500) Rom.
 - amiga-os-130.rom: Kickstart 1.3 (34.5) (A500) Rom.
 - amiga-os-310-a600.rom: Kickstart 3.1 (40.063) (A600) Rom.
@@ -145,9 +145,21 @@ HstWB Installer user packages supports installation of following:
 
 -  EAB WHDLoad Packs.
 
+Support for EAB WHDLoad Packs installation is done with a script called Build EAB WHDLoad Install.
+
+These scripts have been written in both Powershell and Python for cross platform support of Windows, macOS and Linux.
+
+It finds .lha and lzx files for each EAB WHDLoad Pack directory in user packages directory e.g. "C:\Temp\UserPackages" and builds an install scripts supported by HstWB Installer user packages.
+
+From the naming convention used in .lha and lzx filenames it detects hardware (AGA, CD32, CDTV, OCS), language (EN, DE, DE, IT, SE, PL, ES, CZ, DK, FI, GR, CV) and builds a menu to select which hardware and language versions to install. It also adds counts to indicate how many entries will be installed for selected hardwares and languages.
+
+Example of eab-whdload-games menu shown when running self install or user package installation:
+
+![eab-whdload-games_menu.png](screenshots/eab-whdload-games_menu.png?raw=true)
+
 #### Download EAB WHDLoad Packs
 
-Download and prepare EAB WHDLoad Packs with following steps:
+Download EAB WHDLoad Packs with following steps:
 
 1. Open a browser and search for "eab file server" to find ftp connection details on EAB forum page.
 2. Download and install FileZilla from https://filezilla-project.org or use similar ftp client.
@@ -162,11 +174,11 @@ Example of EAB WHDLoad Packs downloaded to user packages directory e.g. "C:\Temp
 
 ![eab_whdload_packs_downloaded.png](screenshots/eab_whdload_packs_downloaded.png?raw=true)
 
-#### Prepare and run Build EAB WHDLoad Install
+#### Prepare Build EAB WHDLoad Install
 
-Build EAB WHDLoad Install script finds .lha and lzx files for each EAB WHDLoad Pack directory and build an install script supported by HstWB Installer. From the naming convention used in filenames it detects hardware (AGA, CD32, CDTV, OCS), language (EN, DE, DE, IT, SE, PL, ES, CZ, DK, FI, GR, CV) and builds a menu to select which hardware and language versions to install.
+To run Build EAB WHDLoad Install script, the downloaded EAB WHDLoad Packs needs to be prepared first.
 
-Prepare and run Build EAB WHDLoad Install with following steps:
+Prepare Build EAB WHDLoad Install with following steps:
 
 1. Rename directories in user packages directory e.g. "C:\Temp\UserPackages":
    1. `Commodore_Amiga_-_WHDLoad_-_Demos` to `eab-whdload-demos`.
@@ -178,7 +190,9 @@ Example of EAB WHDLoad Packs prepared in user packages directory e.g. "C:\Temp\U
 
 ![eab_whdload_packs_prepared.png](screenshots/eab_whdload_packs_prepared.png?raw=true)
 
-Run Build EAB WHDLoad Install script depending on platform used to prepare self install:
+#### Run Build EAB WHDLoad Install
+
+When EAB WHDLoad Packs have been prepared, run Build EAB WHDLoad Install script depending on platform used to prepare self install:
 
 1. Windows: Open user packages directory e.g. "C:\Temp\UserPackages" in Windows Explorer and double-click `build_eab_whdload_install.cmd`.
 2. macOS: Open user packages directory e.g. "C:\Temp\UserPackages" in Finder and double-click `build_eab_whdload_install.command`.
