@@ -1,4 +1,4 @@
-Installing an image on a RaspBerry Pie with Retro Pie
+# Installing an image on a RaspBerry Pie with Retro Pie
 
 This tutorial describes step by step how to install an image on a RaspBerry Pie with Retro Pie.
 

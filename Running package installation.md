@@ -1,4 +1,4 @@
-Running package installation in an emulator or on real Amiga
+# Running package installation in an emulator or on real Amiga
 
 This tutorial describes step by step how to run package installation in an emulator or on real Amiga.
 

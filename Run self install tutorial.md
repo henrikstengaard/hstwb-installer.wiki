@@ -1,3 +1,5 @@
+# Run self install tutorial
+
 This tutorial describes step by step how to run self install in an emulator or on real Amiga.
 
 Self install can be run in following ways:
