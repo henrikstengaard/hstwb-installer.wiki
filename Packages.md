@@ -1,5 +1,3 @@
-# Packages
-
 Following packages are included with HstWB Installer msi installation:
 
 * [BetterWB Package](https://github.com/henrikstengaard/betterwb-package): An enhancement built for Workbench 3.1 by Gulliver for low end Amigas restricted to 68000 processors.

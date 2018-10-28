@@ -1,5 +1,3 @@
-# Image templates
-
 HstWB Installer has following image templates included to build new images from:
 
 1. 2GB: HDF RDB, DH0 (100MB DOS\07), DH1 (1.7GB DOS\07)

@@ -1,5 +1,3 @@
-# Create image with install mode
-
 This tutorial describes step by step how to create an image using install mode.
 
 **1. Start HstWB Installer Setup**

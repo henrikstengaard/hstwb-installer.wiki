@@ -1,5 +1,3 @@
-# Create package installation with build package installation mode
-
 This tutorial describes step by step how to build a package installation using build package installation mode.
 
 **1. Start HstWB Installer Setup**

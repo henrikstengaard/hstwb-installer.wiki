@@ -1,5 +1,3 @@
-# Installing an image on a RaspBerry Pie with Retro Pie
-
 This tutorial describes step by step how to install an image on a RaspBerry Pie with Retro Pie.
 
 When connecting Retro Pie use default credentials for Shell and Samba/Windows share access:

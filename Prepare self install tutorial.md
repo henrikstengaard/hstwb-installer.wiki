@@ -1,5 +1,3 @@
-# Prepare self install tutorial
-
 This tutorial describes step by step how to prepare self install to run in an emulator or on real Amiga.
 
 Self install can be run in following ways:

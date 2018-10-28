@@ -1,5 +1,3 @@
-# Create image with build self install mode
-
 This tutorial describes step by step how to create an image using build self install mode.
 
 **1. Start HstWB Installer Setup**
