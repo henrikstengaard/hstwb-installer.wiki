@@ -1,24 +1,15 @@
-HstWB Installer is a set of powershell scripts, image templates, configuration files, 
-AmigaDOS scripts and binaries used to easily build Amiga HDF or directory images with 
-automated installation of Workbench, Kickstarts roms and packages with additional content.
-It's currently being developed and maintained by Henrik Nørfjand Stengaard.
+HstWB Installer is an application, which can automate installation of Amiga OS, Kickstarts roms and packages with additional content. 
 
-Setting up a blank Amiga HDF image with e.g. PFS3, Workbench, Kickstarts roms, WHDLoad games and demos 
-installed properly can be a cumbersome task unless you spend a lot of time figuring out how this is done step by step.
+Creating new harddrive images for Amiga and installing Amiga OS, Kickstart roms, ClassicWB, WHDLoad games and demos properly can be a cumbersome task unless you spend a lot of time figuring out how this is done step by step.
 
-This is where HstWB Installer come to aid and can help to automate such installations using WinUAE and should 
-be possible for almost anyone to do with very little knowledge about Amiga.
+This is where HstWB Installer come to aid and can help simplifying installations and make it possible for almost anyone to do with very little knowledge about Amiga.
 
-The packages included are BetterWB, HstWB, EAB WHDLoad games and demos menus for both AGA and OCS.
-Menu packages has screenshots and details for EAB games and demos WHDLoad packs configured for
-Arcade Game Selector 2 and iGame.
-These packages can be added to an image configuration and will be installed during HstWB Installer installation process.
+HstWB Installer comes with prepared image templates partitioned, formatted and ready to use for creating a new installation of Amiga OS. It supports automated installation of Amiga OS 3.1 from floppy disks or adf files and Amiga OS 3.9 from cd-rom or iso file. Kickstart roms for WHDLoad are detected by checking rom file MD5 checksums and installed on Amiga system device along with Cloanto Amiga Forever rom key depending on rom files are encrypted or not. Afterwards additional content can be installed with packages and user packages. Packages simplifies installation of Workbench enhancements like BetterWB, ClassicWB and HstWB together with demo and game launchers like Amiga Games Selector 2, iGame and HstLauncher with screenshots and descriptions for each demo and game. User packages simplifies installation of EAB WHDLoad demo and game packages and can be used for additional simple installations by copying files from host OS running HstWB Installer to various drawers in Amiga harddrive image. A minimalistic approach is possible without installing any packages or user packages, which allows own installation of eg. MagicWB or Scalos Workbench enhancements.
 
-In general HstWB Installer is build as a minimalistic as possible using BetterWB and HstWB to
-support A500 as a minimum. HstWB is mainly targeted A500, A600, A1200.
-The minimalistic approach allows users to customize it further with their own preferences like 
-installing eg. MagicWB or Scalos.
- 
-Since Amiga Workbench and Kickstart roms are licensed property these files can't be included 
-as they need to be acquired legally by buying Cloanto Amiga Forever or using grabkick from aminet 
-to dump roms from real Amiga's.
+The installation process used by HstWB Installer is written in AmigaDOS scripts and uses binaries for 68000 CPU to support as many Amiga models as possible.
+
+Amiga OS and Kickstart roms are licensed property and still sold commercially. Therefore use of HstWB Installer requires Amiga OS and Kickstart roms files, floppy disks or cd-roms, which can be bought legally from Cloanto Amiga Forever, Hyperion Entertainment and online Amiga stores. It's also possible to dump required files on a real Amiga using tsgui to dump Amiga OS floppy disks to adf files and grabkick to dump Kickstart roms to rom files. Both tsgui and grabkick can be downloaded from http://aminet.net.
+
+HstWB Installer started as a Workbench enhancement called HstWB and evolved into an idea about how prepared Amiga harddrive images ready for use could be shared publically for download without licenced Amiga OS and Kickstart roms files. This was the base that created the scripts to automate installation and build self install images.
+
+HstWB is short for Henrik NÃ¸rfjand Stengaard who is currently developing and maintaining HstWB Installer.
