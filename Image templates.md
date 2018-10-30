@@ -1,3 +1,9 @@
+HstWB Installer comes with a set of image templates, which are partitioned, formatted and ready for use to create new installations of Amiga OS. These are sized to fit various CF and SD-cards commonly used as modern harddrive replacement for Amiga's. Each image template has a small boot partition and large data partition.
+
+For compatibility with real Amiga's most image templates use RDB (Rigid Disk Block), which describes the structure of the disk and has binaries for filesystems used.
+
+Most use PFS3AIO filesystem for improved speed and support large harddrives above 4GB. Few use FastFileSystem for compatibility and unexpanded Amigas with only chip memory.
+
 HstWB Installer has following image templates included to build new images from:
 
 1. 2GB: HDF RDB, DH0 (100MB DOS\07), DH1 (1.7GB DOS\07)
