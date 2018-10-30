@@ -1,5 +1,5 @@
-## Introduction
-* [What is HstWB Installer](What-is-HstWB-Installer)
+## HstWB Installer
+* [Introduction](Introduction)
 * [Features](Features)
 * [License](License)
 * [Requirements](Requirements)
