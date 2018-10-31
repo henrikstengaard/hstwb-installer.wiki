@@ -12,12 +12,12 @@ First step is to figure out what you want to do:
 HstWB Installer can automated installation of Amiga OS 3.1 or 3.9, Kickstart roms, packages and user packages on a new Amiga harddrive image with following methods:
 
 1. Use prebuild self install image:
-  - Download a prebuild self install image from https://hstwb.firstrealize.com and use WinUAE or FS-UAE Amiga emulators to run self install.
-  - **Recommended for most users and requires only an Amiga emulator, Amiga OS and Kickstart rom files**.
-  - See [Use prebuild self install image](#Use-prebuild-self-install-image) for details about using prebuild self install images.
+   - Download a prebuild self install image from https://hstwb.firstrealize.com and use WinUAE or FS-UAE Amiga emulators to run self install.
+   - **Recommended for most users and requires only an Amiga emulator, Amiga OS and Kickstart rom files**.
+   - See [Use prebuild self install image](#Use-prebuild-self-install-image) for details about using prebuild self install images.
 2. Setup and run install mode:
-  - Configure new image using HstWB Installer setup application and run in install mode.
-  - **Recommended for advanced users and requires Windows 7+ as HstWB Installer is written in Powershell scripts**.
+   - Configure new image using HstWB Installer setup application and run in install mode.
+   - **Recommended for advanced users and requires Windows 7+ as HstWB Installer is written in Powershell scripts**.
 
 ## Install packages or user packages
 
