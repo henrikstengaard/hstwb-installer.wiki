@@ -8,8 +8,8 @@
 
 ## Quickstarts
 * [How to use HstWB Installer](How-to-use-HstWB-Installer)
+* [Use prebuild self install image](Use-prebuild-self-install-image)
 * [Build own images](Build-own-images)
-* [Using prebuild self install images](Using-prebuild-self-install-images)
 * [Install packages in existing image](Install-packages-in-existing-image)
 
 ## Topics
