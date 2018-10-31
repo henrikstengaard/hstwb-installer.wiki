@@ -7,6 +7,7 @@
 * [Requirements](Requirements)
 
 ## Quickstarts
+* [How to use HstWB Installer](How-to-use-HstWB-Installer)
 * [Build own images](Build-own-images)
 * [Using prebuild self install images](Using-prebuild-self-install-images)
 * [Install packages in existing image](Install-packages-in-existing-image)
