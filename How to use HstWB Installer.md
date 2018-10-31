@@ -30,8 +30,16 @@ HstWB Installer can build package and user package installations to install one 
 
 HstWB Installer can build self install images with customized selection of one or more packages.
 
-This is how the prebuild self install images are build and can be useful for users wanting to own self install images with different or own image templates and packages from ones offered with HstWB INstaller.
+This is how the prebuild self install images are build and can be useful for users wanting to build own self install images with different or own image templates and packages from the ones offered with HstWB INstaller.
+
+**Recommended for advanced users and requires Windows 7+ as HstWB Installer is written in Powershell scripts**
+
+See [Create image with build self install mode](Create-image-with-build-self-install-mode) for details about building a self install image.
 
 ## Write image file to disk
 
-TODO
+Writing an image file to disk is commonly needed to use Amiga harddrive images on a real Amiga with following methods:
+
+1. Windows: Use Win32DiskImager to write image file to disk.
+2. macOS: Use ApplePi Baker to write image file to disk.
+3. Linux: Use dd to write image file to disk.
