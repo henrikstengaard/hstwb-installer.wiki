@@ -1,11 +1,5 @@
-HstWB Installer
+HstWB Installer Documentation 
 
-Welcome to HstWB Installer Wiki.
+Use the sidebar in the right side to navigate through the documentation.
 
-Tutorials are currently work-in-progress as they are being moved from github readme to wiki and updated.
-
-## Tutorials
-
-[Prepare self install tutorial](Prepare-self-install-tutorial)
-
-[Run self install tutorial](Run-self-install-tutorial)
+Please start by reading the [introduction](Introduction).
