@@ -1,4 +1,4 @@
-![HstWB Installer Logo](img/hstwb_installer_logo.svg?raw=true)
+![HstWB Installer Logo](img/hstwb_installer_logo.png)
 
 ## HstWB Installer
 * [Introduction](Introduction)
