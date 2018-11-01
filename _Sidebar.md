@@ -39,4 +39,4 @@
 * [Package installation](Package-installation)
   * [Create package installation with build package installation mode](Create-package-installation-with-build-package-installation-mode)
   * [Run package installation tutorial](Run-package-installation-tutorial)
-* [Writing image to CF-SD card with Win32DiskImager](Writing-image-to-CF-SD-card-with-Win32DiskImager)
+* [Use Win32DiskImager to write image file to disk](Use-Win32DiskImager-to-write-image-file-to-disk)
