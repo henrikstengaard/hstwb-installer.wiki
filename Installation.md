@@ -3,7 +3,7 @@ HstWB Installer is written in Powershell and requires Windows to run.
 First examine following supported Windows versions and updates that might be required:
 
 1. [Windows 7](#Windows-7)
-2. [Windows 8 and 8.1](#Windows-8-and-8.1)
+2. [Windows 8 and 8.1](#Windows-8-and-81)
 3. [Windows 10](#Windows-10)
 
 Next HstWB Installer can be installed with following methods:
