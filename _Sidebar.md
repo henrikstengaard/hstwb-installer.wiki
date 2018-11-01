@@ -9,6 +9,10 @@
 
 ## Quickstarts
 * [How to use HstWB Installer](How-to-use-HstWB-Installer)
+  * [Install new image](Install-new-image)
+  * [Install packages or user packages](Install-packages-or-user-packages)
+  * [Build self install images](Build-self-install-images)
+  * [Write image file to disk](Write-image-file-to-disk)
 * [Use prebuild self install image](Use-prebuild-self-install-image)
 * [Build own images](Build-own-images)
 * [Install packages in existing image](Install-packages-in-existing-image)
