@@ -5,6 +5,7 @@
 * [Features](Features)
 * [License](License)
 * [Requirements](Requirements)
+* [Installation](Installation)
 
 ## Quickstarts
 * [How to use HstWB Installer](How-to-use-HstWB-Installer)
