@@ -9,13 +9,14 @@
 
 ## Quickstarts
 * [How to use HstWB Installer](How-to-use-HstWB-Installer)
-  * [Install new image](Install-new-image)
-  * [Install packages or user packages](Install-packages-or-user-packages)
-  * [Build self install images](Build-self-install-images)
-  * [Write image file to disk](Write-image-file-to-disk)
-* [Use prebuild self install image](Use-prebuild-self-install-image)
-* [Build own images](Build-own-images)
-* [Install packages in existing image](Install-packages-in-existing-image)
+* [Install new image](Install-new-image)
+  * [Use prebuild self install image](Use-prebuild-self-install-image)
+  * [Setup and run install mode](Setup-and-run-install-mode)
+* [Install packages or user packages](Install-packages-or-user-packages)
+  * [Use prebuild package or user package installation](Use-prebuild-package-or-user-package-installation)
+  * [Setup and build package or user package installation mode](Setup-and-build-package-or-user-package-installation-mode)
+* [Build self install images](Build-self-install-images)
+* [Write image file to disk](Write-image-file-to-disk)
 
 ## Topics
 * [Installer modes](Installer-modes)

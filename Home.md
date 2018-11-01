@@ -1,5 +1,5 @@
 HstWB Installer Documentation 
 
-Use the sidebar in the right side to navigate through the documentation.
+Please start by reading [Introduction](Introduction) for an introduction to [How to use HstWB Installer](How-to-use-HstWB-Installer)and [How to use HstWB Installer](How-to-use-HstWB-Installer) for quickstart about how to use it.
 
-Please start by reading the [introduction](Introduction).
+Use the sidebar in the right side to navigate through the documentation.
