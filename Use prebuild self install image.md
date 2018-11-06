@@ -28,7 +28,7 @@ Running self install using a real Amiga has following prerequisites:
 
 ## Download
 
-Prebuild Self install images can be downloaded from https://hstwb.firstrealize.com and are available in different Amiga harddrive image sizes to support as many Amiga models and hardware configurations as possible.
+Prebuild self install images can be downloaded from https://hstwb.firstrealize.com and are available in different Amiga harddrive image sizes to support as many Amiga models and hardware configurations as possible.
 
 Following prebuild self install images can be downloaded:
 
@@ -150,7 +150,7 @@ Run HstWB image setup script with following methods:
 - macOS: 
   1. Open macOS Finder.
   2. Double-click "hstwb_image_setup.command".
-  - Ubuntu:
+- Ubuntu:
   1. Open Ubuntu Files.
   2. Double-click "HstWB Image Setup".
 - Linux:
