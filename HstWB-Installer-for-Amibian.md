@@ -3,7 +3,7 @@ HstWB Installer supports latest Amibian v1.4.1001 and comes with a launcher menu
 ## Prerequisites
 
 HstWB Installer for Amibian has following prerequisites:
-- Internet connection: Wired or WiFI configured with ```wifi``` command.
+- Internet connection: Wired or WiFi configured with ```wifi``` command.
 
 ## Optional preparation
 
