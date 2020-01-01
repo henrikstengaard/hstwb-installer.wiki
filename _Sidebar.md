@@ -15,6 +15,8 @@
 * [Install packages or user packages](Install-packages-or-user-packages)
   * [Use prebuild package or user package installation](Use-prebuild-package-or-user-package-installation)
   * [Setup and build package or user package installation mode](Setup-and-build-package-or-user-package-installation-mode)
+* Raspberry Pi
+  * [Install HstWB-Installer for Amibian](Install-HstWB-Installer-for-Amibian)
 * [Build self install images](Build-self-install-images)
 * [Write image file to disk](Write-image-file-to-disk)
 
