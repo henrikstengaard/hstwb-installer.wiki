@@ -23,7 +23,7 @@ Download and prepare USB self install to install HstWB Installer image
       5. Linux: Type "./hstwb_image_setup.sh" and press enter in terminal. 
    2. Manually:
       1. Copy Amiga OS 3.9 iso, Amiga OS 3.1.4 or 3.1 adf files to "amigaos" directory on USB stick.
-      2. Copy Kickstart roms to "kickstart" directory on USB stick. **Kickstart 3.1.4 or 3.1 is required for Amiga emulators. Kickstart 1.3 and others required for WHDLoad should also be copied for automated inatallation.**
+      2. Copy Kickstart roms to "kickstart" directory on USB stick. **Kickstart 3.1.4 or 3.1 is required for Amiga emulators as HstWB Installer uses A1200 configurations to run HstWB Installer. Kickstart 1.3 and others required for WHDLoad should also be copied for automated inatallation.**
 4. Insert USB stick in Raspberry Pi before starting installation of HstWB Installer for Amibian.
 
 ## Installation
