@@ -61,7 +61,7 @@ cd ~
 ```
 2. Download HstWB Installer with git clone command:
 ```
-git clone https://github.com/henrikstengaard/hstwb-installer.git
+git clone https://www.github.com/henrikstengaard/hstwb-installer.git
 ```
 3. Install HstWB Installer with command:
 ```
