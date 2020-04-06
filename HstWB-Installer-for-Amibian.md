@@ -139,6 +139,6 @@ Verify USB stick is properly FAT32 formatted and HstWB self install files are in
 
 ---
 
-**HstWB Installer didn't install or is not starting correctly. What can I do to fix it?
+**HstWB Installer didn't install or is not starting correctly. What can I do to fix it?**
 
 Try uninstall and install HstWB Installer for Amibian again.
