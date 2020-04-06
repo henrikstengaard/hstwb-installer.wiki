@@ -42,16 +42,33 @@ git clone https://github.com/henrikstengaard/hstwb-installer.git
 ./hstwb-installer/launcher/amibian/install.sh
 ```
 
-Follow the dialog messages to complete installation of HstWB Installer for Amibian.
+# Change Amibian boot
 
-## Usage
+Amibian boot can be changed to start one of following during boot:
+- Run Amiga emulator.
+- HstWB Installer for Amibian.
+- Amibian menu.
 
-Start HstWB Installer for Amibian by type ```hstwb``` and press enter in shell. This will show a dialog menu with options to run emulator, setup Amibian and HstWB Installer.
+Changing Amibian boot is enabled during installation when it asks if HstWB Installer should change Amibian boot.
+
+If enabled, Amibian boot can always be changed with following steps:
+
+1. Start HstWB Installer for Amibian.
+2. Select 'Setup', 'Amibian' and 'Change boot' to change what Amibian starts on boot.
+
+## First Time Use
+
+
+## Start HstWB Installer for Amibian
+
+Start HstWB Installer for Amibian by type ```hstwb``` and press enter in shell.
+
+This will show a dialog menu with options to run emulator, setup Amibian and HstWB Installer.
 
 ## Updating
 
 HstWB Installer for Amibian can be updated to latest version with following steps:
-1. Start HstWB Installer for Amibian by type ```hstwb``` and press enter in shell.
+1. Start HstWB Installer for Amibian.
 2. Select 'Update'.
 
 ## FAQ
@@ -59,10 +76,23 @@ HstWB Installer for Amibian can be updated to latest version with following step
 **I selected 'No' to go through first time use steps. How can I go through those steps again?**
 Start HstWB Installer for Amibian and select 'Setup', 'HstWB Installer' and 'First Time Use'.
 
+**How to I install HstWB Installer image?**
+Installing HstWB Installer for Amibian doesn't HstWB Installer image is not installed by default unless it's installed through first time use. HstWB Installer image can be installed with following steps:
+
+1. Start HstWB Installer for Amibian.
+2. Select 'Setup', 'HstWB Installer' and 'Install HstWB Installer image'.
+
+This will download and unzip latest HstWB Installer image and install configuration files prepared for Amiberry and UAE4ARM to start HstWB Installer image. **WARNING: Any existing HstWB Installer image will be overwritten!**
+
+**How do I start HstWB Installer image in the Amiga emulator?**
+HstWB Installer image can be started with following steps:
+
+1. Start HstWB Installer for Amibian.
+2. Select 'Setup', 'HstWB Installer' and 'Find HstWB Self Install' to update HstWB self install mountpoint used by HstWB Installer image. This should show a successful message about mountpoint has been updated.
+3. Select 'Run Amiga emulator' to start Amiga emulator.
+4. Press F12 and double click on 'hstwb-installer-020-jit' configuration to start HstWB Installer image.
+
 **When running Amiga emulator HstWB Installer image doesn't detect any Amiga OS iso or adf files?**
-Amiga OS iso and adf files are installed from attached FAT32 USB device with HstWB self install files and HstWB self install mountpoint needs to be updated prior to manually starting HstWB Installer image in Amiga emulator. Try following steps to update HstWB self install mountpoint:
-1. Quit Amiga emulator, if it's running by pressing F12 and click 'Quit' button.
-2. Start HstWB Installer for Amibian.
-3. Select 'Setup', 'HstWB Installer' and 'Find HstWB Self Install'. This should show a successful message about mountpoint has been updated.
-4. Select 'Run Amiga emulator' to start Amiga emulator.
-5. Press F12 and double click on 'hstwb-installer-020-jit' configuration to start HstWB Installer image.
+Amiga OS iso and adf files are installed from attached FAT32 USB device with HstWB self install files and HstWB self install mountpoint needs to be updated prior to manually starting HstWB Installer image in Amiga emulator. 
+
+Verify USB device is properly FAT32 formatted and HstWB self install files are installed including Amiga OS and Kickstarts files as a minimum.
