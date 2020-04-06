@@ -94,6 +94,8 @@ After installation is complete, HstWB Installer will ask to go through first tim
 - Change WiFi configuration: Simple setup of WiFi network using input dialogs asking for SSID and password.
 - Install HstWB Installer image: Download and install latest HstWB Installer image.
 
+If change Amibian boot is enabled, Amiga emulator should autostart HstWB Installer image
+
 Going through first time use steps is optional and can always be run later with following steps:
 1. Start HstWB Installer for Amibian.
 2. Select 'Setup', 'HstWB Installer' and 'First Time Use' to go through first time use steps.
@@ -173,6 +175,12 @@ If both Kickstart 3.1.4 A1200 and Kickstart 3.1 A1200 are present in HstWB self 
 **During installing HstWB Installer image I selected 'yes' to update Amiga emulator to autostart HstWB Installer, but it's not started automatically when running Amiga emulator?**
 
 Configuring autostart for Amibian 1.5 is only possible by when change Amibian boot is enabled. See [first time use](#change-amibian-boot) section about how to change Amibian boot.
+
+---
+
+**I finished running HstWB Installer image in Amiga emulator and installed Amiga OS or packages that didn't work as I expected. How to I redo running HstWB Installer image again?
+
+See FAQ question 'How to I install HstWB Installer image?'. This can be used to make a new installation of HstWB Installer image and run HstWB Installer image again.
 
 ---
 
