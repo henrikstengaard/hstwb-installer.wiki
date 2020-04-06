@@ -27,6 +27,29 @@ Download and prepare USB self install to install HstWB Installer image
       2. Copy Kickstart roms to "kickstart" directory on USB stick. **Kickstart 3.1.4 or 3.1 is required for Amiga emulators as HstWB Installer uses A1200 configurations to run HstWB Installer. Kickstart 1.3 and others required for WHDLoad should also be copied for automated inatallation.**
 4. Insert USB stick in Raspberry Pi before starting installation of HstWB Installer for Amibian.
 
+## Amibian 1.5
+
+Booting Amibian 1.5, HstWB Installer for Amibian can be installed with following steps:
+
+1. Quit Amiberry by clicking 'Quit' button.
+2. Connect Raspberry Pi to internet:
+   1. Wired: Skip to [install](#install) section to install HstWB Installer for Amibian.
+   2. WiFi:
+      1. Type ```6``` and press enter to start Amibian Configuration Tool.
+      2. Select 'Network options' and 'M2 Wi-fi'.
+
+## Amibian 1.4.1001
+
+Booting Amibian 1.4.1001, HstWB Installer for Amibian can be installed with following steps:
+
+1. Press F12 and quit Amiga emulator by clicking 'Quit' button.
+2. Connect Raspberry Pi to internet:
+   1. Wired: Skip to [install](#install) section to install HstWB Installer for Amibian.
+   2. WiFi:
+      1. Type ```wifi``` and enter SSID and password for WiFi network.
+      2. Save and quit by typing CTRL+X and type 'y' and enter to save.
+      3. Press 'y' and enter to restart Amibian.
+
 ## Install
 
 From Amibian shell HstWB Installer can be installed with following steps:
