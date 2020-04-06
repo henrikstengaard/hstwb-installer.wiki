@@ -164,6 +164,12 @@ Verify USB stick is properly FAT32 formatted and HstWB self install files are in
 
 ---
 
+**Kickstart 3.1.4 A1200 is installed instead of Kickstart 3.1 A1200 for Amiga emulators. Can HstWB Installer for Amibian install only Kickstart 3.1 A1200?**
+
+If both Kickstart 3.1.4 A1200 and Kickstart 3.1 A1200 are present in HstWB self install USB stick 'Kickstart' directory, then HstWB Installer for Amibian will install latest Kickstart A1200 available. To install only Kickstart 3.1 A1200, delete Kickstart 3.1.4 A1200 rom file from HstWB self install USB stick 'Kickstart' directory.
+
+---
+
 **HstWB Installer didn't install or is not starting correctly. What can I do to fix it?**
 
 Try uninstall and install HstWB Installer for Amibian again.
