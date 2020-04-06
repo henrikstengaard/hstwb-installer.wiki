@@ -37,8 +37,12 @@ Booting Amibian 1.5, HstWB Installer for Amibian can be installed with following
    2. WiFi:
       1. Type ```6``` and press enter to start Amibian Configuration Tool.
       2. Select 'Network options' and 'M2 Wi-fi'.
-      3. It might be useful to change keyboard layout as well by selecting 'Localisation Options' and 'Change Keyboard Layout'.
-      4. Press ESC or select 'Finish' to exit Amibian Configuration Tool.
+      3. Press ESC or select 'Finish' to exit Amibian Configuration Tool.
+3. Change keyboard layout and update Amiberry to latest version:
+   1. Type ```6``` and press enter to start Amibian Configuration Tool.
+   2. Select 'Localisation Options' and 'Change Keyboard Layout' to change keyboard layout matching keyboard that is connected to the Raspberry Pi.
+   3. Select 'Update' and 'Update Amiberry master dev' to download, compile and install latest version of Amiberry. **This is required to run HstWB Installer image with JIT enabled!**
+   4. Press ESC or select 'Finish' to exit Amibian Configuration Tool.
 
 ## Amibian 1.4.1001
 
