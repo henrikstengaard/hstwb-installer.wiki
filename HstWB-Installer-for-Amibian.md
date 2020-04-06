@@ -13,7 +13,7 @@ This is optional and is only required for installation of new emulator configura
 
 Download and prepare USB self install to install HstWB Installer image
 1. Download [USB self install](https://hstwb.firstrealize.com/releases/hstwb-installer_1.4.2/usb_self_install.zip).
-2. Unzip to root of a FAT32 formatted USB stick.
+2. Unzip to root of a FAT32 formatted USB stick (or any FAT32 formatted USB device: Harddisk, SSD).
 3. Copy Amiga OS and Kickstart files to USB stick:
    1. Automatically using Cloanto Amiga Forever:
       1. Insert Cloanto Amiga Forever cd/dvd-rom or mount iso.
@@ -29,7 +29,7 @@ Download and prepare USB self install to install HstWB Installer image
 ## Install
 
 From Amibian shell HstWB Installer can be installed with following steps:
-1. Change directory to home directory:
+1. Change directory to home directory with command:
 ```
 cd ~
 ```
@@ -89,7 +89,7 @@ HstWB Installer will restart itself after updating is complete.
 ## Uninstall
 
 From Amibian shell HstWB Installer can be uninstalled with following steps:
-1. Change directory to home directory:
+1. Change directory to home directory with command:
 ```
 cd ~
 ```
@@ -99,7 +99,6 @@ cd ~
 ```
 
 When uninstalled it should show a dialog with successfully uninstall of HstWB Installer for Amibian.
-
 
 ## FAQ
 
@@ -127,15 +126,15 @@ HstWB Installer image can be started with following steps:
 1. Start HstWB Installer for Amibian.
 2. Select 'Setup', 'HstWB Installer' and 'Find HstWB Self Install' to update HstWB self install mountpoint used by HstWB Installer image. This should show a successful message about mountpoint has been updated.
 3. Select 'Run Amiga emulator' to start Amiga emulator.
-4. Press F12 and double click on 'hstwb-installer-020-jit' configuration to start HstWB Installer image.
+4. Press F12 and double-click on 'hstwb-installer-020-jit' configuration to start HstWB Installer image.
 
 ---
 
 **When running Amiga emulator HstWB Installer image doesn't detect any Amiga OS iso or adf files?**
 
-Amiga OS iso and adf files are installed from attached FAT32 USB device with HstWB self install files and HstWB self install mountpoint needs to be updated prior to manually starting HstWB Installer image in Amiga emulator. 
+Amiga OS iso and adf files are installed from attached FAT32 USB stick with HstWB self install files and HstWB self install mountpoint needs to be updated prior to manually starting HstWB Installer image in Amiga emulator. 
 
-Verify USB device is properly FAT32 formatted and HstWB self install files are installed including Amiga OS and Kickstarts files as a minimum. Then retry starting HstWB Installer image.
+Verify USB stick is properly FAT32 formatted and HstWB self install files are installed including Amiga OS and Kickstarts files as a minimum. Then retry starting HstWB Installer image.
 
 ---
 
