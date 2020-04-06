@@ -4,7 +4,7 @@ HstWB Installer supports Amibian v1.5 and v1.4.1001 and comes with a launcher me
 
 HstWB Installer for Amibian has following prerequisites:
 - Amibian 1.5 or 1.4.1001 installed on MicroSD card and running with Raspberry Pi.
-- Internet connection: Wired or WiFi configured with ```wifi``` command.
+- Internet connection: Wired or WiFi.
 
 ## Optional preparation
 
@@ -37,6 +37,8 @@ Booting Amibian 1.5, HstWB Installer for Amibian can be installed with following
    2. WiFi:
       1. Type ```6``` and press enter to start Amibian Configuration Tool.
       2. Select 'Network options' and 'M2 Wi-fi'.
+      3. It might be useful to change keyboard layout as well by selecting 'Localisation Options' and 'Change Keyboard Layout'.
+      4. Press ESC or select 'Finish' to exit Amibian Configuration Tool.
 
 ## Amibian 1.4.1001
 
