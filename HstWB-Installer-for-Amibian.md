@@ -42,6 +42,10 @@ git clone https://github.com/henrikstengaard/hstwb-installer.git
 ./hstwb-installer/launcher/amibian/install.sh
 ```
 
+Follow installation messages to complete installation.
+
+Installation can always be started again, if needed.
+
 # Change Amibian boot
 
 Amibian boot can be changed to start one of following during boot:
@@ -58,6 +62,11 @@ If enabled, Amibian boot can always be changed with following steps:
 
 ## First Time Use
 
+After installation is complete, HstWB Installer will ask to go through first time use steps. These steps helps configuring HstWB Installer first time it's used and will assist with following tasks:
+- Expand filesystem: Expand filesystem to size of MicroSD card size.
+- Find HstWB Self Install: Update HstWB self install mountpoint used by HstWB Installer image to install Amiga OS, Kickstart roms and packages.
+- Change WiFi configuration: Simple setup of WiFi network using input dialogs asking for SSID and password.
+- Install HstWB Installer image: Download and install latest HstWB Installer image.
 
 ## Start HstWB Installer for Amibian
 
@@ -69,7 +78,9 @@ This will show a dialog menu with options to run emulator, setup Amibian and Hst
 
 HstWB Installer for Amibian can be updated to latest version with following steps:
 1. Start HstWB Installer for Amibian.
-2. Select 'Update'.
+2. Select 'Update' to update HstWB Installer to latest version.
+
+HstWB Installer will restart it self after updating is complete.
 
 ## FAQ
 
