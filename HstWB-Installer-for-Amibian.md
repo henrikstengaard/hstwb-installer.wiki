@@ -3,6 +3,7 @@ HstWB Installer supports Amibian v1.5 and v1.4.1001 and comes with a launcher me
 ## Prerequisites
 
 HstWB Installer for Amibian has following prerequisites:
+- Amibian 1.5 or 1.4.1001 installed on MicroSD card and running with Raspberry Pi.
 - Internet connection: Wired or WiFi configured with ```wifi``` command.
 
 ## Optional preparation
