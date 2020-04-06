@@ -56,14 +56,13 @@ HstWB Installer for Amibian can be updated to latest version with following step
 
 ## FAQ
 
-**Q: I selected 'No' to go through first time use steps. How can I go through those steps again?**
-A: Start HstWB Installer for Amibian and select 'Setup', 'HstWB Installer' and 'First Time Use'.
+**I selected 'No' to go through first time use steps. How can I go through those steps again?**
+Start HstWB Installer for Amibian and select 'Setup', 'HstWB Installer' and 'First Time Use'.
 
-**Q: When running Amiga emulator HstWB Installer image doesn't detect any Amiga OS iso or adf files?**
-A: Amiga OS iso and adf files are installed from attached FAT32 USB device with HstWB self install files and HstWB self install mountpoint needs to be updated prior to manually starting HstWB Installer image in Amiga emulator. Try following steps to update HstWB self install mountpoint:
+**When running Amiga emulator HstWB Installer image doesn't detect any Amiga OS iso or adf files?**
+Amiga OS iso and adf files are installed from attached FAT32 USB device with HstWB self install files and HstWB self install mountpoint needs to be updated prior to manually starting HstWB Installer image in Amiga emulator. Try following steps to update HstWB self install mountpoint:
 1. Quit Amiga emulator, if it's running by pressing F12 and click 'Quit' button.
 2. Start HstWB Installer for Amibian.
 3. Select 'Setup', 'HstWB Installer' and 'Find HstWB Self Install'. This should show a successful message about mountpoint has been updated.
 4. Select 'Run Amiga emulator' to start Amiga emulator.
 5. Press F12 and double click on 'hstwb-installer-020-jit' configuration to start HstWB Installer image.
-4. 
