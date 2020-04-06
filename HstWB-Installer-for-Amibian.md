@@ -130,7 +130,7 @@ When uninstalled it should show a dialog with successfully uninstall of HstWB In
 
 **I selected 'No' to go through first time use steps. How can I go through those steps again?**
 
-See [first time use](#first-time-use) section.
+See [first time use](#first-time-use) section about how to go through first time use steps.
 
 ---
 
@@ -167,6 +167,12 @@ Verify USB stick is properly FAT32 formatted and HstWB self install files are in
 **Kickstart 3.1.4 A1200 is installed instead of Kickstart 3.1 A1200 for Amiga emulators. Can HstWB Installer for Amibian install only Kickstart 3.1 A1200?**
 
 If both Kickstart 3.1.4 A1200 and Kickstart 3.1 A1200 are present in HstWB self install USB stick 'Kickstart' directory, then HstWB Installer for Amibian will install latest Kickstart A1200 available. To install only Kickstart 3.1 A1200, delete Kickstart 3.1.4 A1200 rom file from HstWB self install USB stick 'Kickstart' directory.
+
+---
+
+**During installing HstWB Installer image I selected 'yes' to update Amiga emulator to autostart HstWB Installer, but it's not started automatically when running Amiga emulator?**
+
+Configuring autostart for Amibian 1.5 is only possible by when change Amibian boot is enabled. See [first time use](#change-amibian-boot) section about how to change Amibian boot.
 
 ---
 
