@@ -55,7 +55,7 @@ Amibian boot can be changed to start one of following during boot:
 
 Changing Amibian boot is enabled during installation when it asks if HstWB Installer should change Amibian boot.
 
-If enabled, Amibian boot can always be changed with following steps:
+If enabled, Amibian boot can always be changed later with following steps:
 
 1. Start HstWB Installer for Amibian.
 2. Select 'Setup', 'Amibian' and 'Change boot' to change what Amibian starts on boot.
@@ -67,6 +67,10 @@ After installation is complete, HstWB Installer will ask to go through first tim
 - Find HstWB Self Install: Update HstWB self install mountpoint used by HstWB Installer image to install Amiga OS, Kickstart roms and packages.
 - Change WiFi configuration: Simple setup of WiFi network using input dialogs asking for SSID and password.
 - Install HstWB Installer image: Download and install latest HstWB Installer image.
+
+Going through first time use steps is optional and can always be run later with following steps:
+1. Start HstWB Installer for Amibian.
+2. Select 'Setup', 'HstWB Installer' and 'First Time Use' to go through first time use steps.
 
 ## Start HstWB Installer for Amibian
 
@@ -85,7 +89,7 @@ HstWB Installer will restart it self after updating is complete.
 ## FAQ
 
 **I selected 'No' to go through first time use steps. How can I go through those steps again?**
-Start HstWB Installer for Amibian and select 'Setup', 'HstWB Installer' and 'First Time Use'.
+See [first time use](#first-time-use) section.
 
 **How to I install HstWB Installer image?**
 Installing HstWB Installer for Amibian doesn't HstWB Installer image is not installed by default unless it's installed through first time use. HstWB Installer image can be installed with following steps:
