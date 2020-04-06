@@ -1,4 +1,4 @@
-HstWB Installer supports latest Amibian v1.4.1001 and comes with a launcher menu to simplify Amibian usage and installation of HstWB Installer images.
+HstWB Installer supports Amibian v1.5 and v1.4.1001 and comes with a launcher menu to simplify Amibian usage and installation of HstWB Installer images.
 
 ## Prerequisites
 
@@ -37,13 +37,33 @@ cd ~
 ```
 git clone https://github.com/henrikstengaard/hstwb-installer.git
 ```
-3. If HstWB Installer is already installed, it can be updated with git pull command:
-```
-git pull
-```
-4. Install HstWB Installer with command:
+3. Install HstWB Installer with command:
 ```
 ./hstwb-installer/launcher/amibian/install.sh
 ```
 
 Follow the dialog messages to complete installation of HstWB Installer for Amibian.
+
+## Usage
+
+Start HstWB Installer for Amibian by type ```hstwb``` and press enter in shell. This will show a dialog menu with options to run emulator, setup Amibian and HstWB Installer.
+
+## Updating
+
+HstWB Installer for Amibian can be updated to latest version with following steps:
+1. Start HstWB Installer for Amibian by type ```hstwb``` and press enter in shell.
+2. Select 'Update'.
+
+## FAQ
+
+**Q: I selected 'No' to go through first time use steps. How can I go through those steps again?**
+A: Start HstWB Installer for Amibian and select 'Setup', 'HstWB Installer' and 'First Time Use'.
+
+**Q: When running Amiga emulator HstWB Installer image doesn't detect any Amiga OS iso or adf files?**
+A: Amiga OS iso and adf files are installed from attached FAT32 USB device with HstWB self install files and HstWB self install mountpoint needs to be updated prior to manually starting HstWB Installer image in Amiga emulator. Try following steps to update HstWB self install mountpoint:
+1. Quit Amiga emulator, if it's running by pressing F12 and click 'Quit' button.
+2. Start HstWB Installer for Amibian.
+3. Select 'Setup', 'HstWB Installer' and 'Find HstWB Self Install'. This should show a successful message about mountpoint has been updated.
+4. Select 'Run Amiga emulator' to start Amiga emulator.
+5. Press F12 and double click on 'hstwb-installer-020-jit' configuration to start HstWB Installer image.
+4. 
