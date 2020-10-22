@@ -31,19 +31,21 @@ Download and prepare USB self install to install HstWB Installer image
 
 Booting Amibian 1.5, HstWB Installer for Amibian can be installed with following steps:
 
-1. Quit Amiberry by clicking 'Quit' button.
-2. Connect Raspberry Pi to internet:
+1. Boot Raspberri Pi with Amibian 1.5 MicroSD card inserted.
+2. Quit Amiberry by clicking 'Quit' button.
+3. Connect Raspberry Pi to internet:
    1. Wired: Skip to [install](#install) section to install HstWB Installer for Amibian.
    2. WiFi:
       1. Type ```6``` and press enter to start Amibian Configuration Tool.
-      2. Select 'Network options' and 'M2 Wi-fi'.
+      2. Select 'Network Options' and 'Wi-fi'.
       3. Press ESC or select 'Finish' to exit Amibian Configuration Tool.
-3. Update Amibian:
+4. Update Amibian:
    1. Type ```6``` and press enter to start Amibian Configuration Tool.
-   2. Select 'Update' and 'Update Amibian' to download and latest Amibian to latest version of Amiberry.
-   3. Press ESC or select 'Finish' to exit Amibian Configuration Tool.
-   4. Type ```permission``` and press enter to fix permission issues after updating Amibian.
-3. Change keyboard layout and update Amiberry to latest version:
+   2. Select 'Update' and 'Update Amibian' to download and install latest version of Amibian.
+   3. When update is complete, press enter to close 'Amibian updated to latest version' message and continue.
+   4. Press ESC or select 'Finish' to exit Amibian Configuration Tool.
+   5. Type ```permission``` and press enter to fix permission issues after updating Amibian.
+5. Change keyboard layout and update Amiberry to latest version:
    1. Type ```6``` and press enter to start Amibian Configuration Tool.
    2. Select 'Localisation Options' and 'Change Keyboard Layout' to change keyboard layout matching keyboard that is connected to the Raspberry Pi. **This is optional, but it's hard to type certain characters with changing it!**
    3. Select 'Update' and 'Update Amiberry master Branch' to download, compile and install latest version of Amiberry. **This is required to run HstWB Installer image with JIT enabled as Amiberry v3.1.2 fixes JIT issues!**
