@@ -4,7 +4,12 @@ Raspberry Pi OS Lite
 
 ## Login
 
-1. Login username `pi` and password `raspberry`.
+Login to Raspberry Pi OS with following steps:
+1. Enter username `pi`
+2. Enter password `raspberry`.
+
+It's recommended to change the default password to an other for security reasons with following steps:
+1. 
 
 ## Network
 
@@ -31,3 +36,29 @@ WiFi connection should be ready to use right after configuring it.
 Update Raspberry Pi OS to latest version with following steps:
 1. Run `sudo raspi-config`.
 2. Select `8 Update`.
+
+Wait a few minutes for updates to be downloaded and installed.
+
+## Install HstWB Installer
+
+Install HstWB Installer wiht following steps:
+1. Install git with command:
+```
+sudo apt-get --assume-yes install git
+```
+2. Change directory to home directory with command:
+```
+cd ~
+```
+3. Download HstWB Installer with git clone command:
+```
+git clone https://www.github.com/henrikstengaard/hstwb-installer.git
+```
+4. Install HstWB Installer with command:
+```
+./hstwb-installer/launcher/raspberry-pi/install.sh
+```
+
+Follow installation messages to complete installation.
+
+Installation can always be started again, if needed.
