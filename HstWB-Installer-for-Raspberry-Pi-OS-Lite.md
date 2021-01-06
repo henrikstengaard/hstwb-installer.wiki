@@ -36,12 +36,22 @@ WiFi connection should be ready to use right after configuring it.
 Update Raspberry Pi OS to latest version with following steps:
 1. Run `sudo raspi-config`.
 2. Select `8 Update`.
+   - Wait a few minutes for updates to be downloaded and installed.
+3. Exit raspi-config by pressing ESC key.
 
-Wait a few minutes for updates to be downloaded and installed.
+## Configure GL Driver
+
+Configure Raspberry Pi OS to use Fake KMS GL Driver with following steps:
+1. Run `sudo raspi-config`.
+2. Select `6 Advanced Options`.
+3. Select `A2 GL Driver`.
+   - First time this is selected Raspberry Pi OS will install GL drivers.
+4. Select `G2 GL (Fake KMS)`.
+5. Exit raspi-config by pressing ESC key.
 
 ## Install HstWB Installer
 
-Install HstWB Installer wiht following steps:
+Install HstWB Installer with following steps:
 1. Install git with command:
 ```
 sudo apt-get --assume-yes install git
@@ -65,6 +75,12 @@ Installation can always be started again, if needed.
 
 ## First time use
 
+### Install SDL2 KMSDRM
+
+Select Yes to Install SDL2 KMSDRM
+
+Wait 10-30 minutes depending on Raspberry Pi model for SDL2 and related libraries to be compiled and installed.
+
 ### Install Amiberry from source
 
 Choose to install Amiberry from source
@@ -76,8 +92,3 @@ Choose to install Amiberry from source
 
 Wait 10-30 minutes depending on Raspberry Pi model for Amiberry to be compiled and installed.
 
-### Install SDL2 KMSDRM
-
-Select Yes to Install SDL2 KMSDRM
-
-Wait 10-30 minutes depending on Raspberry Pi model for SDL2 and related libraries to be compiled and installed.
