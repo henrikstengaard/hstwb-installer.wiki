@@ -65,6 +65,8 @@ Installation can always be started again, if needed.
 
 ## First time use
 
+### Install Amiberry from source
+
 Choose to install Amiberry from source
 
 1. Select `Stable (master)` branch.
@@ -72,4 +74,10 @@ Choose to install Amiberry from source
 3. Select Raspberry Pi model that matches your Raspberry Pi.
 4. Select `SDL2 + DispmanX (Best performance, Raspberry Pi platforms only)`.
 
-Wait 5-20 minutes for Amiberry to be compiled and installed.
+Wait 10-30 minutes depending on Raspberry Pi model for Amiberry to be compiled and installed.
+
+### Install SDL2 KMSDRM
+
+Select Yes to Install SDL2 KMSDRM
+
+Wait 10-30 minutes depending on Raspberry Pi model for SDL2 and related libraries to be compiled and installed.
