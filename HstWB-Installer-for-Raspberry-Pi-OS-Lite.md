@@ -45,9 +45,10 @@ Configure Raspberry Pi OS to use Fake KMS GL Driver with following steps:
 1. Run `sudo raspi-config`.
 2. Select `6 Advanced Options`.
 3. Select `A2 GL Driver`.
-   - First time this is selected Raspberry Pi OS will install GL drivers.
+   - First time this is selected Raspberry Pi OS will install GL drivers before they can be selected.
 4. Select `G2 GL (Fake KMS)`.
 5. Exit raspi-config by pressing ESC key.
+6. Reboot Raspberry Pi by typing `sudo reboot`.
 
 ## Install HstWB Installer
 
