@@ -62,3 +62,14 @@ git clone https://www.github.com/henrikstengaard/hstwb-installer.git
 Follow installation messages to complete installation.
 
 Installation can always be started again, if needed.
+
+## First time use
+
+Choose to install Amiberry from source
+
+1. Select `Stable (master)` branch.
+2. Select `Latest version`.
+3. Select Raspberry Pi model that matches your Raspberry Pi.
+4. Select `SDL2 + DispmanX (Best performance, Raspberry Pi platforms only)`.
+
+Wait 5-20 minutes for Amiberry to be compiled and installed.
