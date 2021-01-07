@@ -97,4 +97,5 @@ Wait 10-30 minutes depending on Raspberry Pi model for Amiberry to be compiled a
 ## FAQ
 
 **Question: ClassicWB shows vertical lines in every icon. How can this be fixed?**
+
 Answer: Amiberry running with JIT enabled can cause side-effects with components enabled in ClassicWB. From Workbench try opening, Run, Settings, Components, FBlit FText and Disable. Wait 10 seconds and reboot (Run, System, Reboot). The vertical lines in icons should disappear.
