@@ -28,6 +28,7 @@ Configure WiFi with following steps:
 4. Select the contry where the Raspberry Pi is located.
 5. Enter SID.
 6. Enter password.
+7. Exit raspi-config by pressing ESC key.
 
 WiFi connection should be ready to use right after configuring it.
 
