@@ -5,9 +5,10 @@ Prepare Raspberry Pi OS by writing to storage device (Micro-SD) using method des
 Download and install Raspberyr Pi Imager with following steps:
 
 1. Open https://www.raspberrypi.com/software/ in browser.
-2. Download and install Raspberry Pi Imager for your operating system: Windows, macOS or Linux.
 
-![Download](screenshots/raspberry_pi_imager_1.png?raw=true)
+![Download Raspberry Pi Imager](screenshots/raspberry_pi_imager_1.png?raw=true)
+
+2. Download and install Raspberry Pi Imager for your operating system: Windows, macOS or Linux.
 
 Download and install Raspberyr Pi Imager with following steps:
 
