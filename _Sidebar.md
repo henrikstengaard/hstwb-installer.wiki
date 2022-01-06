@@ -16,6 +16,9 @@
   * [Use prebuild package or user package installation](Use-prebuild-package-or-user-package-installation)
   * [Setup and build package or user package installation mode](Setup-and-build-package-or-user-package-installation-mode)
 * Raspberry Pi
+  * [HstWB Installer for Raspberry Pi OS](HstWB-Installer-for-Raspberry-Pi-OS)
+    * [Install HstWB Installer for Raspberry Pi OS Lite](Install-HstWB-Installer-for-Raspberry-Pi-OS-Lite)
+    * [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-Pi-OS)
   * [HstWB Installer for Amibian](HstWB-Installer-for-Amibian)
 * [Build self install images](Build-self-install-images)
 * [Write image file to disk](Write-image-file-to-disk)
