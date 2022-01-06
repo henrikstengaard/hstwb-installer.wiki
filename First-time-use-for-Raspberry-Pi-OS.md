@@ -45,6 +45,8 @@ If something went wrong, first time use can always be started again.
 
 Start building HstWB Installer image with following steps:
 1. Type `hstwb` and press enter to start HstWB Installer.
-2. Select `Run Amiga emulator`.
-3. Select configurations in Amiga emulator.
-4. Double-click `hstwb-build-030-jit.uae` to start building HstWB Installer image.
+2. Select `Setup` and press enter.
+3. Select `HstWB Installer` and press enter.
+4. Select `Run Amiga emulator for HstWB Installer image`.
+5. Select configurations in Amiga emulator.
+6. Double-click `hstwb-build-030-jit.uae` to start building HstWB Installer image.

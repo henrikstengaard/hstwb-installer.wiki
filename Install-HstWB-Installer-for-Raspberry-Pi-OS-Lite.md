@@ -136,8 +136,8 @@ Continue with [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-
 ## Updating
 
 HstWB Installer can be updated to latest version with following steps:
-1. Start HstWB Installer. See [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-Pi-OS).
-2. Select 'Update' to update HstWB Installer to latest version.
+1. Type `hstwb` and press enter to start HstWB Installer.
+2. Select `Update` to update HstWB Installer to latest version.
 
 HstWB Installer will restart itself after updating is complete.
 

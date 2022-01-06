@@ -2,14 +2,11 @@ HstWB Installer supports Raspberry Pi OS Lite and comes with a launcher menu to 
 
 ## Installation
 
-See [Install Raspberry Pi OS](Install-Raspberry-Pi-OS) for steps to install Raspberry Pi OS.
-See [Install HstWB Installer for Raspberry Pi OS Lite](Install-HstWB-Installer-for-Raspberry-Pi-OS-Lite) for steps to install HstWB Installer for Raspberry Pi OS.
+HstWB Installer can be installed following steps:
+1. [Install Raspberry Pi OS](Install-Raspberry-Pi-OS).
+2. [Install HstWB Installer for Raspberry Pi OS Lite](Install-HstWB-Installer-for-Raspberry-Pi-OS-Lite).
 
-## Usage
-
-This section describes how to use HstWB Installer for Raspberry Pi OS.
-
-### Start HstWB Installer
+## Start HstWB Installer
 
 Start HstWB Installer by typing `hstwb` and press enter in shell.
 
@@ -19,7 +16,7 @@ This will show a menu with options to run emulator, setup Raspberry Pi and HstWB
 
 **I selected 'No' to go through first time use steps. How can I go through those steps again?**
 
-See [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-Pi-OS) section about how to go through first time use steps.
+See [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-Pi-OS) for first time use steps and manual start.
 
 ---
 
@@ -30,18 +27,25 @@ Installing HstWB Installer doesn't HstWB Installer image is not installed by def
 1. Start HstWB Installer.
 2. Select 'Setup', 'HstWB Installer' and 'Install HstWB Installer image'.
 
-This will download and unzip latest HstWB Installer image and install configuration files prepared for Amiberry and UAE4ARM to start HstWB Installer image. **WARNING: Any existing HstWB Installer image will be overwritten!**
+Start building HstWB Installer image with following steps:
+1. Type `hstwb` and press enter to start HstWB Installer.
+2. Select `Setup` and press enter.
+3. Select `HstWB Installer` and press enter.
+4. Select `Install HstWB Installer image`.
+
+This will download and unzip latest HstWB Installer image and install configuration files prepared for Amiberry and UAE4ARM to start building HstWB Installer image. **WARNING: Any existing HstWB Installer image will be overwritten!**
 
 ---
 
 **How do I start HstWB Installer image in the Amiga emulator?**
 
-HstWB Installer image can be started with following steps:
-
-1. Start HstWB Installer.
-2. Select 'Setup', 'HstWB Installer' and 'Find HstWB Self Install' to update HstWB self install mountpoint used by HstWB Installer image. This should show a successful message about mountpoint has been updated.
-3. Select 'Run Amiga emulator' to start Amiga emulator.
-4. Press F12 and double-click on 'hstwb-installer-020-jit' configuration to start HstWB Installer image.
+Start building HstWB Installer image with following steps:
+1. Type `hstwb` and press enter to start HstWB Installer.
+2. Select `Setup` and press enter.
+3. Select `HstWB Installer` and press enter.
+4. Select `Run Amiga emulator for HstWB Installer image`.
+5. Select configurations in Amiga emulator.
+6. Double-click `hstwb-build-030-jit.uae` to start building HstWB Installer image.
 
 ---
 
@@ -53,9 +57,9 @@ Verify USB stick is properly FAT32 formatted and HstWB self install files are in
 
 ---
 
-**Kickstart 3.1.4 A1200 is installed instead of Kickstart 3.1 A1200 for Amiga emulators. Can HstWB Installer only install Kickstart 3.1 A1200?**
+**Kickstart 3.2 or 3.1.4 A1200 rom is installed instead of Kickstart 3.1 A1200 for Amiga emulators. Can HstWB Installer only install Kickstart 3.1 A1200?**
 
-If both Kickstart 3.1.4 A1200 and Kickstart 3.1 A1200 are present in HstWB self install USB stick 'Kickstart' directory, then HstWB Installer will install latest Kickstart A1200 available. To install only Kickstart 3.1 A1200, delete Kickstart 3.1.4 A1200 rom file from HstWB self install USB stick 'Kickstart' directory.
+If multiple Kickstart 3.2, 3.1.4 or 3.1 A1200 files are present in HstWB self install USB stick 'Kickstart' directory, then HstWB Installer will install latest Kickstart A1200 available. To install only Kickstart 3.1 A1200, delete Kickstart 3.23.1.4 A1200 rom file from HstWB self install USB stick 'Kickstart' directory.
 
 ---
 
