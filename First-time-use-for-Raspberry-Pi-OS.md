@@ -19,7 +19,7 @@ Download and prepare USB self install files with following steps:
       2. Copy Kickstart roms to "kickstart" directory on USB stick. **Kickstart 3.2, 3.1.4 or 3.1 for A1200 is required by Amiga emulators as HstWB Installer uses A1200 configurations to run HstWB Installer image. Kickstart 1.3 and others required for WHDLoad will also be copied for automated installation.**
 4. Insert USB stick in Raspberry Pi before starting first time use steps.
 
-## Manual start
+## Manual start of first time use
 
 First time use steps can be started manually with following steps:
 1. Type `hstwb` and press enter to start HstWB Installer.
@@ -32,7 +32,10 @@ First time use steps can be started manually with following steps:
 Go through first time use with following steps:
 1. Select `Yes` to go through first time steps.
 2. A success dialog should be displayed with a message that Kickstart 3.2, 3.1.4 or 3.1 A1200 rom was successfully installed in kickstarts directory.
-   - If error TODO.
+   - If HstWB Self Install was not found:
+     1. Check FAT32 formatted USB stick with HstWB self install files is inserted in Raspberry Pi.
+     2. Select `Yes` and press enter to retry find HstWB Self Install.
+     3. If retry still doesn't find HstWB self install, See [manual mount FAT32 devices](#Manual-mount-FAT32-devices) below.
 2. Select `Yes` to download and install latest HstWB Installer UAE4ARM image.
    - Wait 5-10 minutes depending on internet connection to download image.
 3. A success dialog should be displayed with a message about latest HstWB Installer UAE4ARM image was successfully installed.
@@ -50,3 +53,13 @@ Start building HstWB Installer image with following steps:
 4. Select `Run Amiga emulator for HstWB Installer image`.
 5. Select configurations in Amiga emulator.
 6. Double-click `hstwb-build-030-jit.uae` to start building HstWB Installer image.
+
+## Manual mount FAT32 devices
+
+Start building HstWB Installer image with following steps:
+1. Type `hstwb` and press enter to start HstWB Installer.
+2. Select `System` and press enter.
+3. Select `Mount FAT32 devices` and press enter.
+4. Select `Yes` and press enter to mount FAT32 devices.
+5. A list of FAT32 devices and their mountpoints should now contain the attached FAT32 formatted USB device with matching size.
+6. Repeat [manual start of first time use](#Manual-start-of-first-time-use), if HstWB Self install was not found.
