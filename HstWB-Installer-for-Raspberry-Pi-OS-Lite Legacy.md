@@ -1,6 +1,12 @@
 HstWB Installer supports Raspberry Pi OS Lite and comes with a launcher menu to simplify Amiga emulation and installation of HstWB Installer images.
 
-Raspberry Pi OS Lite
+## Requirements
+
+HstWB Installer for Raspberry Pi OS Lite has following requirements:
+
+* Raspberry Pi 400, 4 or 3 running with Raspberry Pi OS Lite.
+
+See [Install Raspberry Pi OS](Install-Raspberry-Pi-OS) for steps to install Raspberry Pi OS.
 
 ## Login
 
@@ -8,7 +14,7 @@ Login to Raspberry Pi OS with following steps:
 1. Enter username `pi`
 2. Enter password `raspberry`.
 
-It's recommended to change the default password to an other for security reasons with following steps:
+It's recommended to change the default password for security reasons with following steps:
 1. 
 
 ## Network

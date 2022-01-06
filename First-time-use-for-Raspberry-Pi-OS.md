@@ -1,0 +1,50 @@
+First time use steps for Raspberry Pi OS will help configure Amiga emulators and install HstWB Installer image as HstWB Installer doesn't come with any Amiga OS or Kickstart roms files.
+
+This requires preparing a FAT32 formatted USB stick with Amiga OS and Kickstart files and can be done before continuing first time use steps.
+
+## Preparation
+
+Download and prepare USB self install files with following steps:
+1. Download USB self install files from https://hstwb.firstrealize.com/download.
+2. Unzip to root of a FAT32 formatted USB stick (or any FAT32 formatted USB device: Harddisk, SSD).
+3. Copy Amiga OS and Kickstart files to USB stick:
+   1. Automatically using Cloanto Amiga Forever:
+      1. Insert Cloanto Amiga Forever cd/dvd-rom or mount iso.
+      2. Windows: Double-click "hstwb_image_setup.cmd" in Windows Explorer.
+      3. macOS: Double-click "hstwb_image_setup.command" in macOS Finder.
+      4. Ubuntu: Double-click "HstWB Image Setup" in Ubuntu Files.
+      5. Linux: Type "./hstwb_image_setup.sh" and press enter in terminal. 
+   2. Manually:
+      1. Copy Amiga OS 3.9 iso, Amiga OS 3.2, 3.1.4 or 3.1 adf files to "amigaos" directory on USB stick.
+      2. Copy Kickstart roms to "kickstart" directory on USB stick. **Kickstart 3.2, 3.1.4 or 3.1 for A1200 is required by Amiga emulators as HstWB Installer uses A1200 configurations to run HstWB Installer image. Kickstart 1.3 and others required for WHDLoad will also be copied for automated installation.**
+4. Insert USB stick in Raspberry Pi before starting first time use steps.
+
+## Manual start
+
+First time use steps can be started manually with following steps:
+1. Type `hstwb` and press enter to start HstWB Installer.
+2. Select `Setup` and press enter.
+3. Select `HstWB Installer` and press enter.
+4. Select `First Time Use` and press enter.
+
+## First time use steps
+
+Go through first time use with following steps:
+1. Select `Yes` to go through first time steps.
+2. A success dialog should be displayed with a message that Kickstart 3.2, 3.1.4 or 3.1 A1200 rom was successfully installed in kickstarts directory.
+   - If error TODO.
+2. Select `Yes` to download and install latest HstWB Installer UAE4ARM image.
+   - Wait 5-10 minutes depending on internet connection to download image.
+3. A success dialog should be displayed with a message about latest HstWB Installer UAE4ARM image was successfully installed.
+
+Amiga emulators and HstWB Installer image is now installed and ready to use.
+
+If something went wrong, first time use can always be started again.
+
+## Start building HstWB Installer image
+
+Start building HstWB Installer image with following steps:
+1. Type `hstwb` and press enter to start HstWB Installer.
+2. Select `Run Amiga emulator`.
+3. Select configurations in Amiga emulator.
+4. Double-click `hstwb-build-030-jit.uae` to start building HstWB Installer image.
