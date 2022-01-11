@@ -197,6 +197,9 @@ AMIGA_EMULATOR = amiberry
 Following installations have been verified and tested January 11th 2022:
 - SDL2 v2.0.18 compiled with 'Optimized for Raspberry Pi 4 / 400, 3 (B+)' SDL2 configuration.
 - Amiberry v4.2.0 (2022-01-06) from stable master branch compiled with Raspberry Pi model 'Raspberry Pi 4 / 400' and 'SDL2' target.
+  - Performance measured with SysInfo v4.4 and no overclocking (may vary depending on Raspberry Pi OS, hardware and configurations):
+    - Raspberry Pi 400: ~360 MIPS with 030, 32MB Z3 and JIT.
+    - Raspberry Pi 4: ~290 MIPS with 030, 32MB Z3 and JIT.
 
 ## Known bugs and issues
 
