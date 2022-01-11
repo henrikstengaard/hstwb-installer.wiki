@@ -192,6 +192,8 @@ UAE4ARM_CONF_PATH = ~/amiga/emulators/uae4arm/conf
 AMIGA_EMULATOR = amiberry
 ```
 
+These are stored in HstWB Installer config file `~/.hstwb-installer/config.sh`.
+
 ## Verified and tested installation
 
 Following installations have been verified and tested January 11th 2022:
