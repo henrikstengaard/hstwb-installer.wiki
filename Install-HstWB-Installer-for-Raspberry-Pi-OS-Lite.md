@@ -172,7 +172,7 @@ cd ~
 ```
 2. Uninstall HstWB Installer with command:
 ```
-./hstwb-installer/launcher/amibian/uninstall.sh
+./hstwb-installer/launcher/raspberry-pi/uninstall.sh
 ```
 
 When uninstalled it should show a dialog with successfully uninstall of HstWB Installer.
