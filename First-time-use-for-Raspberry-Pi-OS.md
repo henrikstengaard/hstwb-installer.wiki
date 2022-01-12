@@ -37,12 +37,14 @@ Go through first time use with following steps:
      2. Select `Yes` and press enter to retry find HstWB Self Install.
      3. If retry still doesn't find HstWB self install, See [manual mount FAT32 devices](#Manual-mount-FAT32-devices) below.
 2. Select `Yes` to download and install latest HstWB Installer UAE4ARM image.
-   - Wait 5-10 minutes depending on internet connection to download image.
+   - Wait 5-10 minutes depending on internet connection to download image and installation of HstWB Installer UAE4ARM image.
 3. A success dialog should be displayed with a message about latest HstWB Installer UAE4ARM image was successfully installed.
 
 Amiga emulators and HstWB Installer image is now installed and ready to use.
 
 If something went wrong, first time use can always be started again.
+
+First time use will start Amiga emulator when rebooted after installing HstWB Installer.
 
 ## Start building HstWB Installer image
 
