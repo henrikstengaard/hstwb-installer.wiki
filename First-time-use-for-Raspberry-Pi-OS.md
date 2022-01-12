@@ -31,14 +31,25 @@ First time use steps can be started manually with following steps:
 
 Go through first time use with following steps:
 1. Select `Yes` to go through first time steps.
+
+[<img src="screenshots/hstwb-installer_rpi_first_time_use_1_install.png" width="50%" alt="First time use steps" />](screenshots/hstwb-installer_rpi_first_time_use_1_install.png)
+
 2. A success dialog should be displayed with a message that Kickstart 3.2, 3.1.4 or 3.1 A1200 rom was successfully installed in kickstarts directory.
+
+[<img src="screenshots/hstwb-installer_rpi_first_time_use_2_kickstart.png" width="50%" alt="Kickstart rom installed" />](screenshots/hstwb-installer_rpi_first_time_use_2_kickstart.png)
+
    - If HstWB Self Install was not found:
      1. Check FAT32 formatted USB stick with HstWB self install files is inserted in Raspberry Pi.
      2. Select `Yes` and press enter to retry find HstWB Self Install.
      3. If retry still doesn't find HstWB self install, See [manual mount FAT32 devices](#Manual-mount-FAT32-devices) below.
 2. Select `Yes` to download and install latest HstWB Installer UAE4ARM image.
+
+[<img src="screenshots/hstwb-installer_rpi_first_time_use_3_install_image.png" width="50%" alt="Install HstWB Installer image" />](screenshots/hstwb-installer_rpi_first_time_use_3_install_image.png)
+
    - Wait 5-10 minutes depending on internet connection to download image and installation of HstWB Installer UAE4ARM image.
 3. A success dialog should be displayed with a message about latest HstWB Installer UAE4ARM image was successfully installed.
+
+[<img src="screenshots/hstwb-installer_rpi_first_time_use_4_image_installed.png" width="50%" alt="HstWB Installer image installed" />](screenshots/hstwb-installer_rpi_first_time_use_4_image_installed.png)
 
 Amiga emulators and HstWB Installer image is now installed and ready to use.
 

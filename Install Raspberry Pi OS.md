@@ -125,8 +125,6 @@ rtt min/avg/max/mdev = 43.630/43.843/44.002/0.138 ms
 
 Press `CTRL + C` to stop pinging.
 
-[<img src="screenshots/raspberry_pi_os_8_ping.png" width="50%" alt="Ping" />](screenshots/raspberry_pi_os_8_ping.png)
-
 ## SSH remote connection
 
 Enabling SSH is optional and mostly for convinience as it allows remote connection with copy & paste of commands to run instead of typing them directly on the Raspberry Pi.
