@@ -32,12 +32,12 @@ git clone https://www.github.com/henrikstengaard/hstwb-installer.git
 ./hstwb-installer/launcher/raspberry-pi/install.sh
 ```
 
-<img src="screenshots/hstwb-installer_rpi_1_install.png" width="50%" alt="Install HstWB Installer" />
+[<img src="screenshots/hstwb-installer_rpi_1_install.png" width="50%" alt="Install HstWB Installer" />](screenshots/hstwb-installer_rpi_1_install.png)
 
 This will install HstWB Installer and go through following steps:
 1. Select `Yes` to install HstWB Installer.
 
-<img src="screenshots/hstwb-installer_rpi_2_change_boot.png" width="50%" alt="Change boot" />
+[<img src="screenshots/hstwb-installer_rpi_2_change_boot.png" width="50%" alt="Change boot" />](screenshots/hstwb-installer_rpi_2_change_boot.png)
 
 2. Select `Yes` to change Raspberry Pi OS boot to use HstWB Installer.
    - This will enable auto-start of Amiga emulator on boot.
