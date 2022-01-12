@@ -6,7 +6,7 @@ Download and install Raspberyr Pi Imager with following steps:
 
 1. Open https://www.raspberrypi.com/software/ in browser.
 
-![Download Raspberry Pi Imager](screenshots/raspberry_pi_imager_1.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_1.png" width="50%" alt="Download Raspberry Pi Imager" />](screenshots/raspberry_pi_imager_1.png)
 
 2. Download and install Raspberry Pi Imager for your operating system: Windows, macOS or Linux.
 
@@ -14,35 +14,35 @@ Download and install Raspberyr Pi Imager with following steps:
 
 1. Start Raspberry Pi Imager
 
-![Main menu](screenshots/raspberry_pi_imager_2.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_2.png" width="50%" alt="Main menu" />](screenshots/raspberry_pi_imager_2.png)
 
 2. Click "CHOOSE OS".
 
-![Choose OS](screenshots/raspberry_pi_imager_3.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_3.png" width="50%" alt="Choose OS" />](screenshots/raspberry_pi_imager_3.png)
 
 3. Click "Raspberry Pi OS (other)".
 
-![Choose Raspberry Pi OS](screenshots/raspberry_pi_imager_4.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_4.png" width="50%" alt="Choose Raspberry Pi OS" />](screenshots/raspberry_pi_imager_4.png)
 
 4. Click "Raspberry Pi OS Lite (32-bit)".
 
-![Choose Raspberry Pi OS Lite](screenshots/raspberry_pi_imager_5.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_5.png" width="50%" alt="Choose Raspberry Pi OS Lite" />](screenshots/raspberry_pi_imager_5.png)
 
 5. Click "CHOOSE STORAGE".
 
-![Choose storage](screenshots/raspberry_pi_imager_6.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_6.png" width="50%" alt="Choose storage" />](screenshots/raspberry_pi_imager_6.png)
 
 6. Click storage device.
 
-![Ready to write](screenshots/raspberry_pi_imager_7.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_7.png" width="50%" alt="Ready to write" />](screenshots/raspberry_pi_imager_7.png)
 
 7. Click "Write" to start writing Raspberry Pi Lite OS to storage device.
 
-![Erase warning](screenshots/raspberry_pi_imager_8.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_8.png" width="50%" alt="Erase warning" />](screenshots/raspberry_pi_imager_8.png)
 
 8. Click "YES" to continue.
 
-![Writing Raspberry Pi OS Lite](screenshots/raspberry_pi_imager_9.png?raw=true)
+[<img src="screenshots/raspberry_pi_imager_9.png" width="50%" alt="Writing Raspberry Pi OS Lite" />](screenshots/raspberry_pi_imager_9.png)
 
 9. Wait for Raspberry Pi Imager to finish writing.
 10. Eject storage device.
@@ -56,11 +56,15 @@ Login to Raspberry Pi OS with following steps:
 1. Enter username `pi`
 2. Enter password `raspberry`.
 
+[<img src="screenshots/raspberry_pi_os_1_login.png" width="50%" alt="Raspberry Pi OS login" />](screenshots/raspberry_pi_os_1_login.png)
+
 It's recommended to change the default password for security reasons with following steps:
 1. Type `passwd` and press enter.
 2. Enter current password and press enter.
 3. Enter new password and press enter.
 4. Enter new password again and press enter.
+
+[<img src="screenshots/raspberry_pi_os_2_passwd.png" width="50%" alt="Change default password" />](screenshots/raspberry_pi_os_2_passwd.png)
 
 ## Network
 
@@ -74,11 +78,26 @@ Configure LAN by connecting ethernet cable and Raspberry Pi will automatically g
 
 Configure WiFi with following steps:
 1. Run `sudo raspi-config`.
+
+[<img src="screenshots/raspberry_pi_os_3_run_raspi-config.png" width="50%" alt="Run raspi-config" />](screenshots/raspberry_pi_os_3_run_raspi-config.png)
+
 2. Select `1 System Options`.
+
+[<img src="screenshots/raspberry_pi_os_4_raspi-config_main.png" width="50%" alt="Raspi-config main menu" />](screenshots/raspberry_pi_os_4_raspi-config_main.png)
+
 3. Select `S1 Wireless LAN`.
+
+[<img src="screenshots/raspberry_pi_os_5_raspi-config_system.png" width="50%" alt="Raspi-config system menu" />](screenshots/raspberry_pi_os_5_raspi-config_system.png)
+
 4. Select the contry where the Raspberry Pi is located.
-5. Enter SID.
-6. Enter password.
+5. Enter SSID.
+
+[<img src="screenshots/raspberry_pi_os_6_raspi-config_ssid.png" width="50%" alt="Raspi-config SSID" />](screenshots/raspberry_pi_os_6_raspi-config_ssid.png)
+
+6. Enter passphrase.
+
+[<img src="screenshots/raspberry_pi_os_7_raspi-config_passphrase.png" width="50%" alt="Raspi-config passphrase" />](screenshots/raspberry_pi_os_7_raspi-config_passphrase.png)
+
 7. Exit raspi-config by pressing ESC key twice.
 
 WiFi connection should be ready to use within 30-60 seconds after configuring it.
@@ -106,6 +125,8 @@ rtt min/avg/max/mdev = 43.630/43.843/44.002/0.138 ms
 
 Press `CTRL + C` to stop pinging.
 
+[<img src="screenshots/raspberry_pi_os_8_ping.png" width="50%" alt="Ping" />](screenshots/raspberry_pi_os_8_ping.png)
+
 ## SSH remote connection
 
 Enabling SSH is optional and mostly for convinience as it allows remote connection with copy & paste of commands to run instead of typing them directly on the Raspberry Pi.
@@ -114,8 +135,17 @@ Enabling SSH is optional and mostly for convinience as it allows remote connecti
 
 Enable SSH connection with following steps:
 1. Run `sudo raspi-config`.
+
+[<img src="screenshots/raspberry_pi_os_3_run_raspi-config.png" width="50%" alt="Run raspi-config" />](screenshots/raspberry_pi_os_3_run_raspi-config.png)
+
 2. Select `3 Interface Options`.
+
+[<img src="screenshots/raspberry_pi_os_4_raspi-config_main.png" width="50%" alt="Raspi-config main menu" />](screenshots/raspberry_pi_os_4_raspi-config_main.png)
+
 3. Select `I2 SSH`.
+
+[<img src="screenshots/raspberry_pi_os_9_raspi-config_interface.png" width="50%" alt="Ping" />](screenshots/raspberry_pi_os_9_raspi-config_interface.png)
+
 4. Select `Yes` to enable SSH connections.
 5. Exit raspi-config by pressing ESC key twice.
 
@@ -151,7 +181,7 @@ wlan0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 
 Raspberry Pi ip-address is listed as `eth0 inet` for etnernet connection or `wlan0 inet` for wifi connection.
 
-Connect to Raspberry with SSH connection on Windows 10, macOS or Linux with following command:
+Connect to Raspberry Pi with SSH connection on Windows 10, macOS or Linux with following command, if ip-address is 192.168.0.150:
 ```
 ssh pi@192.168.0.150
 ```
@@ -164,6 +194,9 @@ Older versions of Windows might have to use PuTTY to connect to Raspberry Pi wit
 
 Update Raspberry Pi OS Software Configuration Tool to latest version with following steps:
 1. Run `sudo raspi-config`.
+
+[<img src="screenshots/raspberry_pi_os_3_run_raspi-config.png" width="50%" alt="Run raspi-config" />](screenshots/raspberry_pi_os_3_run_raspi-config.png)
+
 2. Select `8 Update`.
    - Wait a few minutes for updates to be downloaded and installed.
 3. Exit raspi-config by pressing ESC key.
@@ -175,3 +208,5 @@ To installing software on Raspberry Pi OS it's recommended to download the lates
 Update package lists with following command:
 1. Run `sudo apt-get update`.
    - Wait a few seconds for package lists to be updated.
+
+[<img src="screenshots/raspberry_pi_os_10_apt-get_update.png" width="50%" alt="Update package lists" />](screenshots/raspberry_pi_os_10_apt-get_update.png)
