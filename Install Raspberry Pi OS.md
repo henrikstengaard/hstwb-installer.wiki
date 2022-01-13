@@ -100,7 +100,7 @@ Configure WiFi with following steps:
 
 7. Exit raspi-config by pressing ESC key twice.
 
-WiFi connection should be ready to use within 30-60 seconds after configuring it.
+WiFi connection should be ready to use within 10-30 seconds after configuring it.
 
 ### Test internet connection
 
@@ -127,7 +127,7 @@ Press `CTRL + C` to stop pinging.
 
 ## SSH remote connection
 
-Enabling SSH is optional and mostly for convinience as it allows remote connection with copy & paste of commands to run instead of typing them directly on the Raspberry Pi.
+Enabling SSH is optional and mostly for convenience as it allows remote connection with copy & paste of commands to run instead of typing them directly on the Raspberry Pi.
 
 **It's highly recommended to change the default password with SSH connections enabled and avoid having the Raspberry Pi's ip-address exposed to the internet via NAT routing unless further security measures are configured like firewall autoban of brute force connections and such!**
 
