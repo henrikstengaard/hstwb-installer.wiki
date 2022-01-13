@@ -56,7 +56,7 @@ Download and prepare USB self install files with following steps:
         [<img src="screenshots/hstwb_self_install_amigaos_3.1.png" width="50%" alt="HstWB Self Install Amiga OS 3.1" />](screenshots/hstwb_self_install_amigaos_3.1.png)
 
       2. Copy Kickstart roms to "kickstart" directory on USB stick:
-        - **Kickstart 3.2, 3.1.4 or 3.1 for A1200 is required by Amiga emulators as HstWB Installer for Raspberry Pi uses A1200 configurations to run HstWB Installer image.
+        - **Kickstart 3.2, 3.1.4 or 3.1 for A1200 is required by Amiga emulators as HstWB Installer for Raspberry Pi uses A1200 configurations to run HstWB Installer image.**
         - See `readme.txt` in `kickstart` directory on USB stick for kickstart rom files to copy.
         - Amiga OS 3.2:
           - Copy Kickstart 3.2.1 or 3.2 A1200 rom to `kickstart` directory on USB stick located in `ROM` directory with Amiga OS 3.2 cd-rom and Amiga OS 3.2.1 update.
@@ -65,6 +65,9 @@ Download and prepare USB self install files with following steps:
         - Amiga OS 3.1:
           - Copy Kickstart 3.1 A1200 rom to `kickstart` directory on USB stick.
         - WHDLoad Kickstart roms either Coanto Amiga Forever or own dumps of kickstart roms.
+
+        [<img src="screenshots/hstwb_self_install_kickstart.png" width="50%" alt="HstWB Self Install Amiga OS 3.1" />](screenshots/hstwb_self_install_kickstart.png)
+
 4. Insert USB stick in Raspberry Pi before starting first time use steps.
 
 ## First time use steps
