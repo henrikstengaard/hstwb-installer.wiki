@@ -28,8 +28,8 @@ Download and prepare USB self install files with following steps:
         - Optionally copy Amiga OS 3.9 Boing Bag 1 update lha file to `amigaos`, `amiga-os-3.9` directory on USB stick for Amiga OS 3.9 Boing Bag 1 update installation together with Amiga OS 3.9 installation. **Amiga OS 3.9 Boing Bag 1 update lha file must have filename `BoingBag39-1.lha`.**
         - Optionally copy Amiga OS 3.9 Boing Bag 2 update lha file to `amigaos`, `amiga-os-3.9` directory on USB stick for Amiga OS 3.9 Boing Bag 2 update installation together with Amiga OS 3.9 installation. **Amiga OS 3.9 Boing Bag 2 update lha file must have filename `BoingBag39-2.lha`.**
         - **Don't copy Kickstart 3.2.1, 3.2, 3.1.4 roms to USB stick for Amiga OS 3.1 installation.**
-
-[<img src="screenshots/hstwb_self_install_amigaos_3.9.png" width="50%" alt="HstWB Self Install Amiga OS 3.9" />](screenshots/hstwb_self_install_amigaos_3.9.png)
+        
+        [<img src="screenshots/hstwb_self_install_amigaos_3.9.png" width="50%" alt="HstWB Self Install Amiga OS 3.9" />](screenshots/hstwb_self_install_amigaos_3.9.png)
 
       - Amiga OS 3.2:
         - See `readme.txt` in `amigaos`, `amiga-os-3.2` directory on USB stick for Amiga OS 3.2 files to copy.
@@ -37,7 +37,7 @@ Download and prepare USB self install files with following steps:
         - See `readme.txt` in `amigaos`, `amiga-os-3.2.1` directory on USB stick for Amiga OS 3.2.1 files to copy.
         - Optionally copy Amiga OS 3.2.1 adf files to `amigaos`, `amiga-os-3.2.1` directory on USB stick for Amiga OS 3.2.1 installation together with Amiga OS 3.2 installation.
 
-[<img src="screenshots/hstwb_self_install_amigaos_3.2.png" width="50%" alt="HstWB Self Install Amiga OS 3.2" />](screenshots/hstwb_self_install_amigaos_3.2.png)
+        [<img src="screenshots/hstwb_self_install_amigaos_3.2.png" width="50%" alt="HstWB Self Install Amiga OS 3.2" />](screenshots/hstwb_self_install_amigaos_3.2.png)
 
       - Amiga OS 3.1.4:
         - See `readme.txt` in `amigaos`, `amiga-os-3.1.4` directory on USB stick for Amiga OS 3.1.4 files to copy.
@@ -46,14 +46,14 @@ Download and prepare USB self install files with following steps:
         - Optionally copy Amiga OS 3.1.4.1 adf file to `amigaos`, `amiga-os-3.1.4` directory on USB stick for Amiga OS 3.1.4.1 installation together with Amiga OS 3.1.4 installation.
         - **Don't copy Kickstart 3.2.1, 3.2 roms to USB stick for Amiga OS 3.1.4 installation.**
 
-[<img src="screenshots/hstwb_self_install_amigaos_3.1.4.png" width="50%" alt="HstWB Self Install Amiga OS 3.1.4" />](screenshots/hstwb_self_install_amigaos_3.1.4.png)
+        [<img src="screenshots/hstwb_self_install_amigaos_3.1.4.png" width="50%" alt="HstWB Self Install Amiga OS 3.1.4" />](screenshots/hstwb_self_install_amigaos_3.1.4.png)
 
       - Amiga OS 3.1:
         - See `readme.txt` in `amigaos`, `amiga-os-3.1` directory on USB stick for Amiga OS 3.1 files to copy.
         - Copy Amiga OS 3.1 adf files to `amigaos`, `amiga-os-3.1` directory on USB stick for Amiga OS 3.1 installation.
         - **Don't copy Kickstart 3.2.1, 3.2, 3.1.4 roms to USB stick for Amiga OS 3.1 installation.**
 
-[<img src="screenshots/hstwb_self_install_amigaos_3.1.png" width="50%" alt="HstWB Self Install Amiga OS 3.1" />](screenshots/hstwb_self_install_amigaos_3.1.png)
+        [<img src="screenshots/hstwb_self_install_amigaos_3.1.png" width="50%" alt="HstWB Self Install Amiga OS 3.1" />](screenshots/hstwb_self_install_amigaos_3.1.png)
 
       2. Copy Kickstart roms to "kickstart" directory on USB stick:
         - **Kickstart 3.2, 3.1.4 or 3.1 for A1200 is required by Amiga emulators as HstWB Installer for Raspberry Pi uses A1200 configurations to run HstWB Installer image.
