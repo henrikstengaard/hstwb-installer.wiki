@@ -89,5 +89,3 @@ When it comes to HstWB Installer image installation, the speed of how fast the i
 UAE4ARM is very fast for building HstWB Installer images as it runs faster than Amiberry.
 
 Amiberry is not as fast as UAE4ARM, but has a lot more features.
-
-Choose the Amiga emulator that fits you

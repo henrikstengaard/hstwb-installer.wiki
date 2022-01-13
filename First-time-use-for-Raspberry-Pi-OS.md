@@ -77,7 +77,8 @@ Go through first time use with following steps:
 
 [<img src="screenshots/hstwb-installer_rpi_first_time_use_1_install.png" width="50%" alt="First time use steps" />](screenshots/hstwb-installer_rpi_first_time_use_1_install.png)
 
-2. A success dialog should be displayed with a message that Kickstart 3.2, 3.1.4 or 3.1 A1200 rom was successfully installed in kickstarts directory.
+2. A success dialog should be displayed with a message that Kickstart 3.2.1, 3.2, 3.1.4 or 3.1 A1200 rom was successfully installed in kickstarts directory.
+   - HstWB Installer will only install highest Kickstart rom version, if multiple Kickstart rom versions for A1200 are copied to `kickstart` directory on USB stick.
 
 [<img src="screenshots/hstwb-installer_rpi_first_time_use_2_kickstart.png" width="50%" alt="Kickstart rom installed" />](screenshots/hstwb-installer_rpi_first_time_use_2_kickstart.png)
 

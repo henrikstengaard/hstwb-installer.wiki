@@ -1,13 +1,14 @@
 Installation of HstWB Installer has been tested with following Raspberry OS Lite releases and Raspberry Pi models:
 - Raspberry Pi OS Lite release date October 30th 2021:
-  - Raspberry Pi 400 tested January 11th 2022.
-  - Raspberry Pi 4 tested January 11th 2022.
+  - Raspberry Pi 400 tested on January 11th 2022.
+  - Raspberry Pi 4 tested on January 11th 2022.
+  - Raspberry Pi 3B tested on January 13th 2022.
 
 ## Prerequisites
 
 HstWB Installer for Raspberry Pi OS Lite has following prerequisites:
 
-- Raspberry Pi 400, 4 or 3 running with Raspberry Pi OS Lite.
+- Raspberry Pi 400, 4 or 3 (B+) running with Raspberry Pi OS Lite.
 - Internet connection: Wired or WiFi.
 
 See [Install Raspberry Pi OS](Install-Raspberry-Pi-OS) for steps to install Raspberry Pi OS.
@@ -121,7 +122,14 @@ This will install HstWB Installer and go through following steps:
 
 [<img src="screenshots/hstwb-installer_rpi_19_amiberry_installed.png" width="50%" alt="Amiberry installed" />](screenshots/hstwb-installer_rpi_19_amiberry_installed.png)
 
-11. Select `Yes` to reboot and go through first time use steps.
+11. Select `Yes` to install UAE4ARM from source code.
+   - This is required for running UAE4ARM Amiga emulator and will download, compile and install UAE4ARM.
+
+12. Select `Yes` to enable fake KMS video driver.
+   - This is required for running UAE4ARM Amiga emulator as it uses DispmanX. Without fake KMS video driver, UAE4ARM will show a black screen.
+   - Both Amiberry and UAE4ARM Amiga emulators work with fake KMS video driver enabled.
+
+13. Select `Yes` to reboot and go through first time use steps.
 
 [<img src="screenshots/hstwb-installer_rpi_20_hstwb_installed.png" width="50%" alt="Amiberry installed" />](screenshots/hstwb-installer_rpi_20_hstwb_installed.png)
 
@@ -188,16 +196,7 @@ AMIGA_EMULATOR = amiberry
 
 These are stored in HstWB Installer config file `~/.hstwb-installer/config.sh`.
 
-## Verified and tested installation
-
-Following installations have been verified and tested January 11th 2022:
-- SDL2 v2.0.18 compiled with 'Optimized for Raspberry Pi 4 / 400, 3 (B+)' SDL2 configuration.
-- Amiberry v4.2.0 (2022-01-06) from stable master branch compiled with Raspberry Pi model 'Raspberry Pi 4 / 400' and 'SDL2' target. SDL2 is compiled with 'Optimized for Raspberry Pi 4 / 400, 3 (B+)' configuration.
-  - Performance measured with SysInfo v4.4 and no overclocking of Raspberry Pi (may vary depending on Raspberry Pi OS, hardware and configurations):
-    - Raspberry Pi 400: ~360 MIPS with 030, 32MB Z3 and JIT.
-    - Raspberry Pi 4: ~290 MIPS with 030, 32MB Z3 and JIT.
-
 ## Known bugs and issues
 
-- Installing Amiberry from latest master or develop branch can potentially break. In such case install specific version from stable master branch and select last version that has been verified and tested.
-- Installing UAE4ARM will only show a black screen when started with Raspberry Pi OS Lite release date October 30th 2021. Avoid using UAE4ARM for now with latest Raspberry Pi OS Lite.
+- Installing Amiberry or UAE4ARM from latest master or develop branch can potentially break due to changes in source code and dependencies. In such case install specific version from stable master branch and select last version that has been verified and tested, see [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi).
+- Music doesn't work for AGS2 menu packages due to emulator compatibility issue and has to be turned off by deleting the file `SYS:Prefs/AGS2/ags2music`.
