@@ -66,21 +66,23 @@ Following installations have been verified and tested on January 13th 2022:
 
 ## Performance
 
-Following table shows different Raspberry Pi models, emulators and video drivers configurations and their performance measured with SysInfo v4.4 and no overclocking of Raspberry Pi running Raspberry Pi OS Lite 2021-10-30 (32-bit).
+Following table shows different Raspberry Pi models, emulators and video drivers configurations and their performance measured with SysInfo v4.4 and no overclocking of Raspberry Pi running Raspberry Pi OS Lite 2021-10-30 (32-bit) ordered by Raspberry Pi model and Mips descending.
 
 | Raspberry Pi model | Test date | Emulator | Video driver | Mips | MFlops | CPU | Z3 Fast Ram | JIT | Notes |
 | --- | --- | --- | --- | --: | --: | --- | --- | --- | --- |
-| Raspberry Pi 400 | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 | KMS | 375.67 | 138.94 | 030 | 32MB | Yes | |
-| Raspberry Pi 400 | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 | Fake KMS | 391.29 | 145.55 | 030 | 32MB | Yes | |
 | Raspberry Pi 400 | 2022-01-13 | UAE4ARM v1.0 (96fd90b) | Fake KMS | 607.16 | 225.13 | 030 | 32MB | Yes | |
+| Raspberry Pi 400 | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 | Fake KMS | 391.29 | 145.55 | 030 | 32MB | Yes | |
+| Raspberry Pi 400 | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 | KMS | 375.67 | 138.94 | 030 | 32MB | Yes | |
+| Raspberry Pi 4 | 2022-01-13 | UAE4ARM v1.0 (96fd90b) | Fake KMS | 488.19 | 172.44 | 030 | 32MB | Yes | |
 | Raspberry Pi 4 | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 | KMS | 287.10 | 102.62 | 030 | 32MB | Yes | |
 | Raspberry Pi 4 | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 | Fake KMS | 284.59 | 111.43 | 030 | 32MB | Yes | |
-| Raspberry Pi 4 | 2022-01-13 | UAE4ARM v1.0 (96fd90b) | Fake KMS | 488.19 | 172.44 | 030 | 32MB | Yes | |
-| Raspberry Pi 3B | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 + DispmanX | Fake KMS | 100.45 | 56.41 | 030 | 32MB | Yes | Audio stutters, options changed doesn't help |
-| Raspberry Pi 3B | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 | Fake KMS | 24.32 | 19.27 | 030 | 32MB | Yes | |
-| Raspberry Pi 3B | 2022-01-13 | UAE4ARM v1.0 (96fd90b) | Fake KMS | 242.57 | 164.41 | 030 | 32MB | Yes | |
+| Raspberry Pi 3 B | 2022-01-13 | UAE4ARM v1.0 (96fd90b) | Fake KMS | 242.57 | 164.41 | 030 | 32MB | Yes | |
+| Raspberry Pi 3 B | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 + DispmanX | Fake KMS | 100.45 | 56.41 | 030 | 32MB | Yes | Audio stutters, options changed doesn't help |
+| Raspberry Pi 3 B | 2022-01-13 | Amiberry v4.2.0 (2022-01-06), SDL2 | Fake KMS | 24.32 | 19.27 | 030 | 32MB | Yes | |
 
 These are only rough numbers and may vary depending on Raspberry Pi model and configurations, but it gives an idea about whats possible and how Raspberry Pi model and configurations compare.
+
+For Raspberry Pi 400 and 4, numbers are almost the same with KMS and Fake KMS video driver, but Fake KMS video driver gives a little extra performance.
 
 ## Why is performance important
 

@@ -75,7 +75,7 @@ This will install HstWB Installer and go through following steps:
 [<img src="screenshots/hstwb-installer_rpi_8_samba_installed.png" width="50%" alt="Samba installed" />](screenshots/hstwb-installer_rpi_8_samba_installed.png)
 
 8. Select `Yes` to force 1080p HDMI resolution, if Raspberry Pi model is 4 / 400 and 4K displays are used.
-   - This will improve performance of Amiga emulators as 4K HDMI resolutions causes slow downs in Amiga emulators.
+   - This will improve performance of Amiga emulators as 4K HDMI resolutions causes slow downs in Amiga emulators for Raspberry Pi model is 4 / 400 and 4K displays. It's also useful to force 1080p HDMI resolution for Raspberry Pi 3 B as Raspberry Pi OS Lite is configured with a VGA like resolution by default.
 
 [<img src="screenshots/hstwb-installer_rpi_9_force_1080p_hdmi.png" width="50%" alt="Force 1080p HDMI resolution" />](screenshots/hstwb-installer_rpi_9_force_1080p_hdmi.png)
 
@@ -122,16 +122,36 @@ This will install HstWB Installer and go through following steps:
 
 [<img src="screenshots/hstwb-installer_rpi_19_amiberry_installed.png" width="50%" alt="Amiberry installed" />](screenshots/hstwb-installer_rpi_19_amiberry_installed.png)
 
+   6. Select `Yes` to select Amiberry as default Amiga emulator.
+
+[<img src="screenshots/hstwb-installer_rpi_20_amiberry_default.png" width="50%" alt="Amiberry as default" />](screenshots/hstwb-installer_rpi_20_amiberry_default.png)
+
 11. Select `Yes` to install UAE4ARM from source code.
    - This is required for running UAE4ARM Amiga emulator and will download, compile and install UAE4ARM.
+
+[<img src="screenshots/hstwb-installer_rpi_21_install_uae4arm.png" width="50%" alt="Install UAE4ARM" />](screenshots/hstwb-installer_rpi_21_install_uae4arm.png)
+
+   1. Select Raspberry Pi model matching your Raspberry Pi: `Raspberry Pi 4 / 400`, `Raspberry Pi 3 (B+)`, `Raspberry Pi 2` or `Raspberry Pi 1 / Zero`.
+
+[<img src="screenshots/hstwb-installer_rpi_22_uae4arm_model.png" width="50%" alt="Select Raspberry Pi model" />](screenshots/hstwb-installer_rpi_22_uae4arm_model.png)
+
+   - Wait 10-30 minutes depending on Raspberry Pi model for UAE4ARM to be compiled and installed.
+
+[<img src="screenshots/hstwb-installer_rpi_23_uae4arm_installed.png" width="50%" alt="UAE4ARM installed" />](screenshots/hstwb-installer_rpi_24_uae4arm_installed.png)
+
+   2. Select `Yes` to select UAE4ARM as default Amiga emulator.
+
+[<img src="screenshots/hstwb-installer_rpi_24_uae4arm_default.png" width="50%" alt="UAE4ARM as default" />](screenshots/hstwb-installer_rpi_24_uae4arm_default.png)
 
 12. Select `Yes` to enable fake KMS video driver.
    - This is required for running UAE4ARM Amiga emulator as it uses DispmanX. Without fake KMS video driver, UAE4ARM will show a black screen.
    - Both Amiberry and UAE4ARM Amiga emulators work with fake KMS video driver enabled.
 
+[<img src="screenshots/hstwb-installer_rpi_25_fake_kms.png" width="50%" alt="Fake KMS video driver" />](screenshots/hstwb-installer_rpi_25_fake_kms.png)
+
 13. Select `Yes` to reboot and go through first time use steps.
 
-[<img src="screenshots/hstwb-installer_rpi_20_hstwb_installed.png" width="50%" alt="Amiberry installed" />](screenshots/hstwb-installer_rpi_20_hstwb_installed.png)
+[<img src="screenshots/hstwb-installer_rpi_26_hstwb_installed.png" width="50%" alt="HstWB Installer installed" />](screenshots/hstwb-installer_rpi_26_hstwb_installed.png)
 
 HstWB Installer is now installed, ready to use and will reboot to first time use steps.
 
@@ -199,4 +219,4 @@ These are stored in HstWB Installer config file `~/.hstwb-installer/config.sh`.
 ## Known bugs and issues
 
 - Installing Amiberry or UAE4ARM from latest master or develop branch can potentially break due to changes in source code and dependencies. In such case install specific version from stable master branch and select last version that has been verified and tested, see [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi).
-- Music doesn't work for AGS2 menu packages due to emulator compatibility issue and has to be turned off by deleting the file `SYS:Prefs/AGS2/ags2music`.
+- Music doesn't work for AGS2 menu packages due to emulator compatibility issue and can in some cases cause a lock up, but Amiga emulator can still be quit wiht F12. Current fix is to turned off by deleting the file `SYS:Prefs/AGS2/ags2music`.
