@@ -19,33 +19,35 @@ Copy Amiga OS files with following steps:
      - Optionally copy Amiga OS 3.9 Boing Bag 2 update lha file to `amigaos`, `amiga-os-3.9` directory for Amiga OS 3.9 Boing Bag 2 update installation together with Amiga OS 3.9 installation. **Amiga OS 3.9 Boing Bag 2 update lha file must have filename `BoingBag39-2.lha`.**
      - **Don't copy Kickstart 3.2.1, 3.2, 3.1.4 roms for Amiga OS 3.1 installation.**
         
-   [<img src="screenshots/hstwb_self_install_amigaos_3.9.png" width="50%" alt="HstWB Self Install Amiga OS 3.9" />](screenshots/hstwb_self_install_amigaos_3.9.png)
+     [<img src="screenshots/hstwb_self_install_amigaos_3.9.png" width="50%" alt="HstWB Self Install Amiga OS 3.9" />](screenshots/hstwb_self_install_amigaos_3.9.png)
 
    - Amiga OS 3.2:
-     - See [Amiga OS 3.2 files](#Amiga-OS-3.2-files) for Amiga OS 3.2 files to copy.
+     - See [Amiga OS 3.2 files](#amiga-os-32-files) for Amiga OS 3.2 files to copy.
      - Copy Amiga OS 3.2 adf files to `amigaos`, `amiga-os-3.2` directory for Amiga OS 3.2 installation.
 
-   - Amiga OS 3.2.1:
-     - See [Amiga OS 3.2.1 files](#Amiga-OS-3.2.1-files) for Amiga OS 3.2.1 files to copy.
-     - Optionally copy Amiga OS 3.2.1 adf files to `amigaos`, `amiga-os-3.2.1` directory for Amiga OS 3.2.1 installation together with Amiga OS 3.2 installation.
+     [<img src="screenshots/hstwb_self_install_amigaos_3.2.png" width="50%" alt="HstWB Self Install Amiga OS 3.2" />](screenshots/hstwb_self_install_amigaos_3.2.png)
 
-   [<img src="screenshots/hstwb_self_install_amigaos_3.2.png" width="50%" alt="HstWB Self Install Amiga OS 3.2" />](screenshots/hstwb_self_install_amigaos_3.2.png)
+   - Amiga OS 3.2.1:
+     - See [Amiga OS 3.2.1 files](#amiga-os-321-files) for Amiga OS 3.2.1 files to copy.
+     - Optionally copy Amiga OS 3.2.1 adf files to `amigaos`, `amiga-os-3.2.1` directory for Amiga OS 3.2.1 installation together with Amiga OS 3.2 installation. Amiga OS 3.2.1 requires Amiga OS 3.2 files are copied.
+
+     [<img src="screenshots/hstwb_self_install_amigaos_3.2.1.png" width="50%" alt="HstWB Self Install Amiga OS 3.2" />](screenshots/hstwb_self_install_amigaos_3.2.1.png)
 
    - Amiga OS 3.1.4:
-     - See [Amiga OS 3.1.4 files](#Amiga-OS-3.1.4-files) for Amiga OS 3.1.4 files to copy.
+     - See [Amiga OS 3.1.4 files](#amiga-os-314-files) for Amiga OS 3.1.4 files to copy.
      - Copy Amiga OS 3.1.4 adf files to `amigaos`, `amiga-os-3.1.4` directory for Amiga OS 3.1.4 installation.
-     - Optionally copy Amiga OS 3.1.4 icon pack lha file to `amigaos`, `amiga-os-3.1.4` directory for Amiga OS 3.1.4 icon pack installation together with Amiga OS 3.1.4 installation.
      - Optionally copy Amiga OS 3.1.4.1 adf file to `amigaos`, `amiga-os-3.1.4` directory for Amiga OS 3.1.4.1 installation together with Amiga OS 3.1.4 installation.
+     - Optionally copy Amiga OS 3.1.4 icon pack lha file to `amigaos`, `amiga-os-3.1.4` directory for Amiga OS 3.1.4 icon pack installation together with Amiga OS 3.1.4 installation.
      - **Don't copy Kickstart 3.2.1, 3.2 roms for Amiga OS 3.1.4 installation.**
 
-   [<img src="screenshots/hstwb_self_install_amigaos_3.1.4.png" width="50%" alt="HstWB Self Install Amiga OS 3.1.4" />](screenshots/hstwb_self_install_amigaos_3.1.4.png)
+     [<img src="screenshots/hstwb_self_install_amigaos_3.1.4.png" width="50%" alt="HstWB Self Install Amiga OS 3.1.4" />](screenshots/hstwb_self_install_amigaos_3.1.4.png)
 
    - Amiga OS 3.1:
-     - See [Amiga OS 3.1 files](#Amiga-OS-3.1-files) for Amiga OS 3.1 files to copy.
+     - See [Amiga OS 3.1 files](#amiga-os-31-files) for Amiga OS 3.1 files to copy.
      - Copy Amiga OS 3.1 adf files to `amigaos`, `amiga-os-3.1` directory for Amiga OS 3.1 installation.
      - **Don't copy Kickstart 3.2.1, 3.2, 3.1.4 roms for Amiga OS 3.1 installation.**
 
-   [<img src="screenshots/hstwb_self_install_amigaos_3.1.png" width="50%" alt="HstWB Self Install Amiga OS 3.1" />](screenshots/hstwb_self_install_amigaos_3.1.png)
+     [<img src="screenshots/hstwb_self_install_amigaos_3.1.png" width="50%" alt="HstWB Self Install Amiga OS 3.1" />](screenshots/hstwb_self_install_amigaos_3.1.png)
 
 ## Copy Kickstart files
 
