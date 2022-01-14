@@ -1,3 +1,9 @@
+**HstWB Installer for Amibian is obsolete and no longer maintained as Amibian is no longer maintained.**
+
+**See [HstWB Installer for Raspberry Pi OS](HstWB-Installer-for-Raspberry-Pi-OS) for installing HstWB Installer for Raspberry Pi OS.**
+
+---
+
 HstWB Installer supports Amibian v1.5 and v1.4.1001 and comes with a launcher menu to simplify Amibian usage and installation of HstWB Installer images.
 
 ## Prerequisites

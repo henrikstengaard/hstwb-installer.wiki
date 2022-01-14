@@ -13,9 +13,9 @@ Download and prepare USB self install files with following steps:
 
 [<img src="screenshots/hstwb_self_install_root.png" width="50%" alt="HstWB Self Install root" />](screenshots/hstwb_self_install_root.png)
 
-3. Amiga OS and Kickstart files are required, see [Prepare Amiga OS and Kickstart](#Prepare-Amiga-OS-and-Kickstart) about how which Amiga OS and Kickstart to copy to USB stick.
+3. Amiga OS and Kickstart files are required, see [Prepare Amiga OS and Kickstart](Prepare-Amiga-OS-and-Kickstart) about which Amiga OS and Kickstart to copy to USB stick.
    - **Kickstart 3.2, 3.1.4 or 3.1 for A1200 is required by Amiga emulators as HstWB Installer for Raspberry Pi uses A1200 configurations to run HstWB Installer image.**
-4. For installation of WHDLoad games, demos and magazines, see [Prepare WHDLoad Packs](#Prepare-WHDLoad-Packs) about how to download and prepare WHDLoad packs on USB stick.
+4. For installation of WHDLoad games, demos and magazines, see [Prepare WHDLoad Packs](Prepare-WHDLoad-Packs) about how to download and prepare WHDLoad packs on USB stick.
 
 When ready, insert USB stick in Raspberry Pi before starting first time use steps.
 

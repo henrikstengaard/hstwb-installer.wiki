@@ -15,13 +15,6 @@
 * [Install packages or user packages](Install-packages-or-user-packages)
   * [Use prebuild package or user package installation](Use-prebuild-package-or-user-package-installation)
   * [Setup and build package or user package installation mode](Setup-and-build-package-or-user-package-installation-mode)
-* Raspberry Pi
-  * [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi)
-  * [HstWB Installer for Raspberry Pi OS](HstWB-Installer-for-Raspberry-Pi-OS)
-    * [Install Raspberry Pi OS](Install-Raspberry-Pi-OS)
-    * [Install HstWB Installer for Raspberry Pi OS Lite](Install-HstWB-Installer-for-Raspberry-Pi-OS-Lite)
-    * [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-Pi-OS)
-  * [HstWB Installer for Amibian](HstWB-Installer-for-Amibian)
 * [Build self install images](Build-self-install-images)
 * [Write image file to disk](Write-image-file-to-disk)
 
@@ -47,3 +40,16 @@
   * [Create package installation with build package installation mode](Create-package-installation-with-build-package-installation-mode)
   * [Run package installation tutorial](Run-package-installation-tutorial)
 * [Use Win32DiskImager to write image file to disk](Use-Win32DiskImager-to-write-image-file-to-disk)
+
+## Usage
+* Preparation
+  * [Prepare Amiga OS and Kickstart](Prepare-Amiga-OS-and-Kickstart)
+  * [Prepare WHDLoad Packs](Prepare-WHDLoad-Packs)
+
+## Raspberry Pi
+* [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi)
+* [HstWB Installer for Raspberry Pi OS](HstWB-Installer-for-Raspberry-Pi-OS)
+  * [Install Raspberry Pi OS](Install-Raspberry-Pi-OS)
+  * [Install HstWB Installer for Raspberry Pi OS Lite](Install-HstWB-Installer-for-Raspberry-Pi-OS-Lite)
+  * [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-Pi-OS)
+* [HstWB Installer for Amibian](HstWB-Installer-for-Amibian)
