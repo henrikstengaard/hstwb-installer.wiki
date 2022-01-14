@@ -2,7 +2,7 @@ HstWB Installer comes with a WHDLoad Packs user package that automates installat
 
 ## EAB Retroplay WHDLoad Packs
 
-Retroplay at English Amiga Board maintains and updates WHDLoad Packs containing games, demos and magazines.
+Retroplay at [English Amiga Board forum](http://eab.abime.net/index.php) maintains and updates WHDLoad Packs containing games, demos and magazines.
 
 These are updated regularly with new WHDLoad slaves and entries.
 

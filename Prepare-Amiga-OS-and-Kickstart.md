@@ -13,7 +13,7 @@ Copy Amiga OS files with following steps:
 2. Manually:
    - **For optimal Amiga OS installation, don't copy files for all Amiga OS'es. Only copy files for one Amiga OS to install!**
    - Amiga OS 3.9:
-     - See [Amiga OS 3.9 files](#Amiga-OS-3.9-files) for Amiga OS 3.9 files to copy.
+     - See [Amiga OS 3.9 files](#amiga-os-39-files) for Amiga OS 3.9 files to copy.
      - Copy Amiga OS 3.9 iso and Boing Bag update lha files to `amigaos`, `amiga-os-3.9` directory for Amiga OS 3.9 installation. **Amiga OS 3.9 iso file must have filename `AmigaOS3.9.iso`.**
      - Optionally copy Amiga OS 3.9 Boing Bag 1 update lha file to `amigaos`, `amiga-os-3.9` directory for Amiga OS 3.9 Boing Bag 1 update installation together with Amiga OS 3.9 installation. **Amiga OS 3.9 Boing Bag 1 update lha file must have filename `BoingBag39-1.lha`.**
      - Optionally copy Amiga OS 3.9 Boing Bag 2 update lha file to `amigaos`, `amiga-os-3.9` directory for Amiga OS 3.9 Boing Bag 2 update installation together with Amiga OS 3.9 installation. **Amiga OS 3.9 Boing Bag 2 update lha file must have filename `BoingBag39-2.lha`.**
