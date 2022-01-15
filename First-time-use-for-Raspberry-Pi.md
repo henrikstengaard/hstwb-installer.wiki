@@ -73,8 +73,6 @@ See [first time use steps](#First-time-use-steps) to go through steps.
 
 * [Start-Amiga-emulator-on-Raspberry-Pi](Start-Amiga-emulator-on-Raspberry-Pi)
 
-
-
 ## Manual mount FAT32 devices
 
 Start building HstWB Installer image with following steps:

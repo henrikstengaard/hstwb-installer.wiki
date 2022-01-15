@@ -270,4 +270,4 @@ These are stored in HstWB Installer config file `~/.hstwb-installer/config.sh`.
 
 - Installing Amiberry or UAE4ARM from latest master or develop branch can potentially break due to changes in source code and dependencies. In such case install specific version from stable master branch and select last version that has been verified and tested, see [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi).
 - Switching between KMS or Fake KMS video driver can result in no sound due to different asound cards. If no sound is played with Amiberry or UAE4ARM, see [Change asound card](#Change-asound-card) to change asound card playing audio.
-- Music doesn't work for AGS2 menu packages due to emulator compatibility issue and can in some cases cause a lock up, but Amiga emulator can still be quit wiht F12. Current fix is to turn AGS2 music off by deleting the file `SYS:Prefs/AGS2/ags2music`.
+- Music doesn't work for AGS2 menu packages due to emulator compatibility issue and can in some cases cause a lock up, but Amiga emulator can still be quit with F12. Current fix is to turn AGS2 music off by deleting the file `SYS:Prefs/AGS2/ags2music`.
