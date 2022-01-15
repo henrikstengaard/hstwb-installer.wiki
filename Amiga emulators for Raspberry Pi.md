@@ -13,18 +13,70 @@ Github: https://github.com/midwan/amiberry
 Install Amiberry Amiga emulator with HstWB Installer for Raspberry Pi with following steps:
 1. Type `hstwb` and press enter to start HstWB Installer.
 
-[<img src="screenshots/hstwb_rpi_1_run_hstwb.png" width="50%" alt="Run HstWB" />](screenshots/hstwb_rpi_1_run_hstwb.png)
+   [<img src="screenshots/hstwb_rpi_1_run_hstwb.png" width="50%" alt="Run HstWB" />](screenshots/hstwb_rpi_1_run_hstwb.png)
 
 2. Select `Setup` and press enter.
 
-[<img src="screenshots/hstwb_rpi_2_hstwb_main_menu.png" width="50%" alt="HstWB main menu" />](screenshots/hstwb_rpi_2_hstwb_main_menu.png)
+   [<img src="screenshots/hstwb_rpi_2_hstwb_main_menu.png" width="50%" alt="HstWB main menu" />](screenshots/hstwb_rpi_2_hstwb_main_menu.png)
 
 3. Select `Emulators` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup.png" width="50%" alt="HstWB setup menu" />](screenshots/hstwb-installer_rpi_setup.png)
+
 4. Select `Amiberry` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup_amiberry.png" width="50%" alt="HstWB setup Amiberry" />](screenshots/hstwb-installer_rpi_setup_amiberry.png)
+
 5. Select `Install SDL2` and press enter.
+
+6. Select `Yes` to install SDL2 from source code.
+
+   [<img src="screenshots/hstwb-installer_rpi_10_install_sdl2.png" width="50%" alt="Install SDL2" />](screenshots/hstwb-installer_rpi_10_install_sdl2.png)
+
+   1. Select SDL2 configuration matching your Raspberry Pi: `Optimized for Raspberry Pi 4 / 400, 3 (B+)` or `Optimized for Raspberry Pi 2, 1 / Zero`.
+
+   [<img src="screenshots/hstwb-installer_rpi_11_sdl2_configuration.png" width="50%" alt="SDL2 configuration" />](screenshots/hstwb-installer_rpi_11_sdl2_configuration.png)
+
+   - Wait 10-30 minutes depending on Raspberry Pi model for SDL2 and related libraries to be compiled and installed.
+
+   [<img src="screenshots/hstwb-installer_rpi_12_sdl2_installed.png" width="50%" alt="SDL2 installed" />](screenshots/hstwb-installer_rpi_12_sdl2_installed.png)
+
+7. Select `Install Amiberry` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup_amiberry.png" width="50%" alt="HstWB setup Amiberry" />](screenshots/hstwb-installer_rpi_setup_amiberry.png)
+
+8. Select `Yes` to install Amiberry from source code.
+
+   [<img src="screenshots/hstwb-installer_rpi_13_install_amiberry.png" width="50%" alt="Install Amiberry" />](screenshots/hstwb-installer_rpi_13_install_amiberry.png)
+
+   1. Select Raspberry Pi model matching your Raspberry Pi: `Raspberry Pi 4 / 400`, `Raspberry Pi 3 (B+)`, `Raspberry Pi 2` or `Raspberry Pi 1 / Zero`.
+
+   [<img src="screenshots/hstwb-installer_rpi_14_amiberry_model.png" width="50%" alt="Select Raspberry Pi model" />](screenshots/hstwb-installer_rpi_14_amiberry_model.png)
+
+   2. Select `32-bit` operating system.
+
+   [<img src="screenshots/hstwb-installer_rpi_15_amiberry_os.png" width="50%" alt="Select operating system" />](screenshots/hstwb-installer_rpi_15_amiberry_os.png)
+
+   3. Select `SDL2` SDL2 target.
+
+   [<img src="screenshots/hstwb-installer_rpi_16_amiberry_sdl2.png" width="50%" alt="Select SDL2 target" />](screenshots/hstwb-installer_rpi_16_amiberry_sdl2.png)
+
+   - Wait a few seconds for git clone and update of Amiberry source code.
+   4. Select `Stable (master)` Amiberry branch.
+
+   [<img src="screenshots/hstwb-installer_rpi_17_amiberry_branch.png" width="50%" alt="Select Amiberry branch" />](screenshots/hstwb-installer_rpi_17_amiberry_branch.png)
+
+   5. Select `Latest version` of Amiberry.
+
+   [<img src="screenshots/hstwb-installer_rpi_18_amiberry_version.png" width="50%" alt="Select Amiberry version" />](screenshots/hstwb-installer_rpi_18_amiberry_version.png)
+
    - Wait 10-30 minutes depending on Raspberry Pi model for Amiberry to be compiled and installed.
-6. Select `Install Amiberry` and press enter.
-   - Wait 10-30 minutes depending on Raspberry Pi model for Amiberry to be compiled and installed.
+
+   [<img src="screenshots/hstwb-installer_rpi_19_amiberry_installed.png" width="50%" alt="Amiberry installed" />](screenshots/hstwb-installer_rpi_19_amiberry_installed.png)
+
+   6. Select `Yes` to select Amiberry as default Amiga emulator.
+
+   [<img src="screenshots/hstwb-installer_rpi_20_amiberry_default.png" width="50%" alt="Amiberry as default" />](screenshots/hstwb-installer_rpi_20_amiberry_default.png)
 
 ## UAE4ARM
 
@@ -37,32 +89,73 @@ Github: https://github.com/Chips-fr/uae4arm-rpi
 Install UAE4ARM Amiga emulator with HstWB Installer for Raspberry Pi with following steps:
 1. Type `hstwb` and press enter to start HstWB Installer.
 
-[<img src="screenshots/hstwb_rpi_1_run_hstwb.png" width="50%" alt="Run HstWB" />](screenshots/hstwb_rpi_1_run_hstwb.png)
+   [<img src="screenshots/hstwb_rpi_1_run_hstwb.png" width="50%" alt="Run HstWB" />](screenshots/hstwb_rpi_1_run_hstwb.png)
 
 2. Select `Setup` and press enter.
 
-[<img src="screenshots/hstwb_rpi_2_hstwb_main_menu.png" width="50%" alt="HstWB main menu" />](screenshots/hstwb_rpi_2_hstwb_main_menu.png)
+   [<img src="screenshots/hstwb_rpi_2_hstwb_main_menu.png" width="50%" alt="HstWB main menu" />](screenshots/hstwb_rpi_2_hstwb_main_menu.png)
 
 3. Select `Emulators` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup.png" width="50%" alt="HstWB setup menu" />](screenshots/hstwb-installer_rpi_setup.png)
+
 4. Select `UAE4ARM` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup_emulators.png" width="50%" alt="HstWB setup emulators" />](screenshots/hstwb-installer_rpi_setup_emulators.png)
+
 5. Select `Install UAE4ARM` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup_uae4arm.png" width="50%" alt="HstWB setup UAE4ARM" />](screenshots/hstwb-installer_rpi_setup_uae4arm.png)
+
+6. Select `Yes` to install UAE4ARM from source code.
+
+   [<img src="screenshots/hstwb-installer_rpi_21_install_uae4arm.png" width="50%" alt="Install UAE4ARM" />](screenshots/hstwb-installer_rpi_21_install_uae4arm.png)
+
+   1. Select Raspberry Pi model matching your Raspberry Pi: `Raspberry Pi 4 / 400`, `Raspberry Pi 3 (B+)`, `Raspberry Pi 2` or `Raspberry Pi 1 / Zero`.
+
+   [<img src="screenshots/hstwb-installer_rpi_22_uae4arm_model.png" width="50%" alt="Select Raspberry Pi model" />](screenshots/hstwb-installer_rpi_22_uae4arm_model.png)
+
    - Wait 10-30 minutes depending on Raspberry Pi model for UAE4ARM to be compiled and installed.
-6. Select `Exit` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_23_uae4arm_installed.png" width="50%" alt="UAE4ARM installed" />](screenshots/hstwb-installer_rpi_24_uae4arm_installed.png)
+
+   2. Select `Yes` to select UAE4ARM as default Amiga emulator.
+
+   [<img src="screenshots/hstwb-installer_rpi_24_uae4arm_default.png" width="50%" alt="UAE4ARM as default" />](screenshots/hstwb-installer_rpi_24_uae4arm_default.png)
+
 7. Select `Exit` and press enter.
-8. Select `Raspberry Pi OS` and press enter.
-9. Select `Enable Fake KMS video driver` and press enter.
-10. Select `Yes` to reboot Raspberry Pi.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup_uae4arm.png" width="50%" alt="HstWB setup UAE4ARM" />](screenshots/hstwb-installer_rpi_setup_uae4arm.png)
+
+8. Select `Exit` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup.png" width="50%" alt="HstWB setup menu" />](screenshots/hstwb-installer_rpi_setup.png)
+
+9. Select `Raspberry Pi OS` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup.png" width="50%" alt="HstWB setup menu" />](screenshots/hstwb-installer_rpi_setup.png)
+
+10. Select `Enable Fake KMS video driver` and press enter.
+
+    [<img src="screenshots/hstwb-installer_rpi_setup_raspberry_pi_os.png" width="50%" alt="HstWB setup Raspberry Pi OS" />](screenshots/hstwb-installer_rpi_setup_raspberry_pi_os.png)
+
+11. Select `Yes` to reboot Raspberry Pi.
 
 ## Verified and tested installation
 
-Following installations have been verified and tested on January 13th 2022:
+Following installations have been verified and tested on January 13th 2022 with Raspberry Pi OS Lite 2021-10-30 (32-bit):
 - Amiberry v4.2.0 (2022-01-06) from stable master branch:
-  - Raspberry Pi 400 / 4:
+  - Raspberry Pi 4 / 400:
     - SDL2 v2.0.18 compiled with 'Optimized for Raspberry Pi 4 / 400, 3 (B+)' SDL2 configuration.
     - Amiberry v4.2.0 (2022-01-06) compiled with Raspberry Pi model 'Raspberry Pi 4 / 400' and 'SDL2' target.
   - Raspberry Pi 3 (B+):
     - SDL2 v2.0.18 compiled with 'Optimized for Raspberry Pi 4 / 400, 3 (B+)' SDL2 configuration.
     - Amiberry v4.2.0 (2022-01-06) compiled with Raspberry Pi model 'Raspberry Pi 3 (B+)' and 'SDL2' target.
+- UAE4ARM v1.0 (96fd90b):
+  - Raspberry Pi 4 / 400:
+    - UAE4ARM compiled with Raspberry Pi model 'Raspberry Pi 4 / 400'.
+  - Raspberry Pi 3 (B+):
+    - UAE4ARM compiled with Raspberry Pi model 'Raspberry Pi 3 (B+)'.
 
 ## Performance
 

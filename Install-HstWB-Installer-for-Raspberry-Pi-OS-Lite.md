@@ -2,7 +2,7 @@ Installation of HstWB Installer has been tested with following Raspberry OS Lite
 - Raspberry Pi OS Lite release date October 30th 2021:
   - Raspberry Pi 400 tested on January 11th 2022.
   - Raspberry Pi 4 tested on January 11th 2022.
-  - Raspberry Pi 3B tested on January 13th 2022.
+  - Raspberry Pi 3 B tested on January 13th 2022.
 
 ## Prerequisites
 
@@ -159,6 +159,49 @@ If something went wrong during install, installation can always be started again
 
 Continue with [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-Pi-OS) for steps to configure Kickstart roms for Amiga emulators and install HstWB Installer image.
 
+## Change asound card
+
+Configured asound card defines where audio is played: HDMI or headphones.
+
+Change asound card with following steps:
+
+1. Type `hstwb` and press enter to start HstWB Installer.
+
+   [<img src="screenshots/hstwb_rpi_1_run_hstwb.png" width="50%" alt="Run HstWB" />](screenshots/hstwb_rpi_1_run_hstwb.png)
+
+2. Select `Raspberry Pi OS` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup.png" width="50%" alt="HstWB setup menu" />](screenshots/hstwb-installer_rpi_setup.png)
+
+3. Select `Change asound card` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup_raspberry_pi_os.png" width="50%" alt="HstWB setup Raspberry Pi OS" />](screenshots/hstwb-installer_rpi_setup_raspberry_pi_os.png)
+
+4. Select `Yes` to change asound card.
+
+   [<img src="screenshots/hstwb-installer-rpi_change_asound_card.png" width="50%" alt="Change asound card" />](screenshots/hstwb-installer-rpi_change_asound_card.png)
+
+5. Select sound card from list to use for playing audio.
+   - List of asound cards with KMS video driver:
+```
+0 [vc4hdmi0       ]: vc4-hdmi - vc4-hdmi-0
+1 [vc4hdmi1       ]: vc4-hdmi - vc4-hdmi-1
+```
+   - Select `vc4-hdmi-0` to play sound through HDMI port 0.
+   - Select `vc4-hdmi-1` to play sound through HDMI port 1.
+
+   [<img src="screenshots/hstwb-installer_rpi_kms_sound_cards.png" width="50%" alt="KMS sound cards" />](screenshots/hstwb-installer_rpi_kms_sound_cards.png)
+
+   - List of asound cards with Fake KMS video driver:
+```
+0 [b1             ]: bcm2835_hdmi - bcm2835 HDMI 1
+1 [Headphones     ]: bcm2835_headpho - bcm2835 headphones
+```
+   - Select `bcm2835 HDMI 1` to play sound through HDMI port 1.
+   - Select `Headphones` to play sound through headphones.
+
+   [<img src="screenshots/hstwb-installer_rpi_fkms_sound_cards.png" width="50%" alt="Fake KMS sound cards" />](screenshots/hstwb-installer_rpi_fkms_sound_cards.png)
+
 ## Network file transfer
 
 With Samba installed, files can be transferred to and from Raspberry Pi users home directories using network connection.
@@ -173,6 +216,8 @@ Connections, if Raspberry Pi has ip-address `192.168.0.150`:
 
 On Windows, open File Manager and enter connection path in location.
 
+[<img src="screenshots/hstwb-installer-rpi_windows_network_shares.png" width="50%" alt="Windows network shares" />](screenshots/hstwb-installer-rpi_windows_network_shares.png)
+
 On macOS, open Finder and from menu, click Go, Connect to Server and enter connection path.
 
 Samba password can be changed by running `smbpasswd` command from shell.
@@ -181,7 +226,12 @@ Samba password can be changed by running `smbpasswd` command from shell.
 
 HstWB Installer can be updated to latest version with following steps:
 1. Type `hstwb` and press enter to start HstWB Installer.
+
+   [<img src="screenshots/hstwb_rpi_1_run_hstwb.png" width="50%" alt="Run HstWB" />](screenshots/hstwb_rpi_1_run_hstwb.png)
+
 2. Select `Update` to update HstWB Installer to latest version.
+
+   [<img src="screenshots/hstwb_rpi_2_hstwb_main_menu.png" width="50%" alt="HstWB main menu" />](screenshots/hstwb_rpi_2_hstwb_main_menu.png)
 
 HstWB Installer will restart itself after updating is complete.
 
@@ -219,4 +269,5 @@ These are stored in HstWB Installer config file `~/.hstwb-installer/config.sh`.
 ## Known bugs and issues
 
 - Installing Amiberry or UAE4ARM from latest master or develop branch can potentially break due to changes in source code and dependencies. In such case install specific version from stable master branch and select last version that has been verified and tested, see [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi).
-- Music doesn't work for AGS2 menu packages due to emulator compatibility issue and can in some cases cause a lock up, but Amiga emulator can still be quit wiht F12. Current fix is to turned off by deleting the file `SYS:Prefs/AGS2/ags2music`.
+- Switching between KMS or Fake KMS video driver can result in no sound due to different asound cards. If no sound is played with Amiberry or UAE4ARM, see [Change asound card](#Change-asound-card) to change asound card playing audio.
+- Music doesn't work for AGS2 menu packages due to emulator compatibility issue and can in some cases cause a lock up, but Amiga emulator can still be quit wiht F12. Current fix is to turn AGS2 music off by deleting the file `SYS:Prefs/AGS2/ags2music`.
