@@ -122,7 +122,7 @@ This will install HstWB Installer and go through following steps:
 
 [<img src="screenshots/hstwb-installer_rpi_19_amiberry_installed.png" width="50%" alt="Amiberry installed" />](screenshots/hstwb-installer_rpi_19_amiberry_installed.png)
 
-   6. Select `Yes` to select Amiberry as default Amiga emulator.
+   6. Select `Yes` to use Amiberry as default Amiga emulator.
 
 [<img src="screenshots/hstwb-installer_rpi_20_amiberry_default.png" width="50%" alt="Amiberry as default" />](screenshots/hstwb-installer_rpi_20_amiberry_default.png)
 
@@ -139,7 +139,7 @@ This will install HstWB Installer and go through following steps:
 
 [<img src="screenshots/hstwb-installer_rpi_23_uae4arm_installed.png" width="50%" alt="UAE4ARM installed" />](screenshots/hstwb-installer_rpi_24_uae4arm_installed.png)
 
-   2. Select `Yes` to select UAE4ARM as default Amiga emulator.
+   2. Select `Yes` to use UAE4ARM as default Amiga emulator.
 
 [<img src="screenshots/hstwb-installer_rpi_24_uae4arm_default.png" width="50%" alt="UAE4ARM as default" />](screenshots/hstwb-installer_rpi_24_uae4arm_default.png)
 

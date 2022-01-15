@@ -25,9 +25,11 @@ Install Amiberry Amiga emulator with HstWB Installer for Raspberry Pi with follo
 
 4. Select `Amiberry` and press enter.
 
-   [<img src="screenshots/hstwb-installer_rpi_setup_amiberry.png" width="50%" alt="HstWB setup Amiberry" />](screenshots/hstwb-installer_rpi_setup_amiberry.png)
+   [<img src="screenshots/hstwb-installer_rpi_setup_emulators.png" width="50%" alt="HstWB setup emulators" />](screenshots/hstwb-installer_rpi_setup_emulators.png)
 
 5. Select `Install SDL2` and press enter.
+
+   [<img src="screenshots/hstwb-installer_rpi_setup_amiberry.png" width="50%" alt="HstWB setup Amiberry" />](screenshots/hstwb-installer_rpi_setup_amiberry.png)
 
 6. Select `Yes` to install SDL2 from source code.
 
@@ -74,9 +76,11 @@ Install Amiberry Amiga emulator with HstWB Installer for Raspberry Pi with follo
 
    [<img src="screenshots/hstwb-installer_rpi_19_amiberry_installed.png" width="50%" alt="Amiberry installed" />](screenshots/hstwb-installer_rpi_19_amiberry_installed.png)
 
-   6. Select `Yes` to select Amiberry as default Amiga emulator.
+   6. Select `Yes` to use Amiberry as default Amiga emulator.
 
    [<img src="screenshots/hstwb-installer_rpi_20_amiberry_default.png" width="50%" alt="Amiberry as default" />](screenshots/hstwb-installer_rpi_20_amiberry_default.png)
+
+Amiberry is now installed and ready to use.
 
 ## UAE4ARM
 
@@ -119,7 +123,7 @@ Install UAE4ARM Amiga emulator with HstWB Installer for Raspberry Pi with follow
 
    [<img src="screenshots/hstwb-installer_rpi_23_uae4arm_installed.png" width="50%" alt="UAE4ARM installed" />](screenshots/hstwb-installer_rpi_24_uae4arm_installed.png)
 
-   2. Select `Yes` to select UAE4ARM as default Amiga emulator.
+   2. Select `Yes` to use UAE4ARM as default Amiga emulator.
 
    [<img src="screenshots/hstwb-installer_rpi_24_uae4arm_default.png" width="50%" alt="UAE4ARM as default" />](screenshots/hstwb-installer_rpi_24_uae4arm_default.png)
 
@@ -129,7 +133,7 @@ Install UAE4ARM Amiga emulator with HstWB Installer for Raspberry Pi with follow
 
 8. Select `Exit` and press enter.
 
-   [<img src="screenshots/hstwb-installer_rpi_setup.png" width="50%" alt="HstWB setup menu" />](screenshots/hstwb-installer_rpi_setup.png)
+   [<img src="screenshots/hstwb-installer_rpi_setup_emulators.png" width="50%" alt="HstWB setup emulators" />](screenshots/hstwb-installer_rpi_setup_emulators.png)
 
 9. Select `Raspberry Pi OS` and press enter.
 
@@ -140,6 +144,8 @@ Install UAE4ARM Amiga emulator with HstWB Installer for Raspberry Pi with follow
     [<img src="screenshots/hstwb-installer_rpi_setup_raspberry_pi_os.png" width="50%" alt="HstWB setup Raspberry Pi OS" />](screenshots/hstwb-installer_rpi_setup_raspberry_pi_os.png)
 
 11. Select `Yes` to reboot Raspberry Pi.
+
+UAE4ARM is now installed and ready to use.
 
 ## Verified and tested installation
 
