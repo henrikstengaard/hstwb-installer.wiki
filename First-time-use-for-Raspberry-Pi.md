@@ -71,26 +71,9 @@ First time use steps can be started manually with following steps:
 
 See [first time use steps](#First-time-use-steps) to go through steps.
 
-## Start building HstWB Installer image
+* [Start-Amiga-emulator-on-Raspberry-Pi](Start-Amiga-emulator-on-Raspberry-Pi)
 
-Start building HstWB Installer image with following steps:
-1. Type `hstwb` and press enter to start HstWB Installer.
 
-[<img src="screenshots/hstwb_rpi_1_run_hstwb.png" width="50%" alt="Run HstWB" />](screenshots/hstwb_rpi_1_run_hstwb.png)
-
-2. Select `Setup` and press enter.
-
-[<img src="screenshots/hstwb_rpi_2_hstwb_main_menu.png" width="50%" alt="HstWB main menu" />](screenshots/hstwb_rpi_2_hstwb_main_menu.png)
-
-3. Select `HstWB Installer` and press enter.
-
-[<img src="screenshots/hstwb_rpi_3_hstwb_setup_menu.png" width="50%" alt="HstWB Installer menu" />](screenshots/hstwb_rpi_3_hstwb_setup_menu.png)
-
-4. Select `Run Amiga emulator for HstWB Installer image`.
-
-5. Select configurations in Amiga emulator.
-
-6. Double-click `hstwb-build-030-jit.uae` to start building HstWB Installer image.
 
 ## Manual mount FAT32 devices
 

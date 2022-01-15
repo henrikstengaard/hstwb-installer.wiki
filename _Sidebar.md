@@ -48,8 +48,9 @@
 
 ## Raspberry Pi
 * [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi)
-* [HstWB Installer for Raspberry Pi OS](HstWB-Installer-for-Raspberry-Pi-OS)
-  * [Install Raspberry Pi OS](Install-Raspberry-Pi-OS)
-  * [Install HstWB Installer for Raspberry Pi OS Lite](Install-HstWB-Installer-for-Raspberry-Pi-OS-Lite)
-  * [First time use for Raspberry Pi OS](First-time-use-for-Raspberry-Pi-OS)
-* [HstWB Installer for Amibian](HstWB-Installer-for-Amibian)
+* [HstWB Installer for Raspberry Pi](HstWB-Installer-for-Raspberry-Pi)
+* [Install Raspberry Pi OS](Install-Raspberry-Pi-OS)
+* [Install HstWB Installer for Raspberry Pi OS Lite](Install-HstWB-Installer-for-Raspberry-Pi-OS-Lite)
+* [First time use for Raspberry Pi](First-time-use-for-Raspberry-Pi)
+* [Start-Amiga-emulator-on-Raspberry-Pi](Start-Amiga-emulator-on-Raspberry-Pi)
+* [HstWB-Installer-for-Raspberry-Pi-FAQ](HstWB-Installer-for-Raspberry-Pi-FAQ)

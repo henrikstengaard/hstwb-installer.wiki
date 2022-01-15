@@ -12,6 +12,8 @@ Amiberry and video driver:
 - Amiberry works with both KMS and Fake KMS video driver is enabled.
 - Amiberry must be compiled with `SDL2` target and not `SDL2 + DispmanX`.
 
+Press F12 when Amiberry has started Amiga emulation to enter Amiberry configurstion.
+
 ### Install Amiberry
 
 Install Amiberry Amiga emulator with HstWB Installer for Raspberry Pi with following steps:
@@ -93,8 +95,10 @@ UAE4ARM is a port of uae4arm for Raspberry Pi.
 Github: https://github.com/Chips-fr/uae4arm-rpi
 
 UAE4ARM and video driver:
-- Fake KMS video driver is enabled as it uses DispmanX. Without fake KMS video driver, UAE4ARM will show a black screen.
+- UAE4ARM requires fake KMS video driver is enabled as it uses DispmanX. Without fake KMS video driver, UAE4ARM will show a black screen.
 - Both Amiberry and UAE4ARM Amiga emulators work with fake KMS video driver enabled.
+
+Press F12 when UAE4ARM has started Amiga emulation to enter UAE4ARM configuration.
 
 ### Install UAE4ARM
 
