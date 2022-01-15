@@ -28,7 +28,7 @@ Start building HstWB Installer image with following steps:
 
    [<img src="screenshots/hstwb_rpi_uae4arm_configurations.jpg" width="50%" alt="UAE4ARM configurations" />](screenshots/hstwb_rpi_uae4arm_configurations.jpg)
 
-6. Double-click `hstwb-build-030-jit.uae` to start building HstWB Installer image.
+6. Double-click `hstwb-build-030-jit` to start building HstWB Installer image.
    - Amiberry
 
    [<img src="screenshots/hstwb_rpi_amiberry_configurations.jpg" width="50%" alt="Amiberry configurations" />](screenshots/hstwb_rpi_amiberry_configurations.jpg)
@@ -56,13 +56,13 @@ After build of HstWB Installer image is complete, configure autostart of HstWB I
 3. Select configurations in Amiga emulator.
    - Amiberry
 
-   [<img src="screenshots/hstwb_rpi_amiberry_configurations.jpg" width="50%" alt="Amiberry configurations" />](screenshots/hstwb_rpi_amiberry_configurations.jpg)
+   [<img src="screenshots/hstwb_rpi_amiberry_start.jpg" width="50%" alt="Amiberry start" />](screenshots/hstwb_rpi_amiberry_start.jpg)
 
    - UAE4ARM
 
-   [<img src="screenshots/hstwb_rpi_uae4arm_configurations.jpg" width="50%" alt="UAE4ARM configurations" />](screenshots/hstwb_rpi_uae4arm_configurations.jpg)
+   [<img src="screenshots/hstwb_rpi_uae4arm_start.jpg" width="50%" alt="UAE4ARM start" />](screenshots/hstwb_rpi_uae4arm_configurations.jpg)
 
-4. Click `hstwb-run-030-jit.uae` and click `Load`.
+4. Click `hstwb-run-030-jit` and click `Load`.
    - Amiberry
    
    [<img src="screenshots/hstwb_rpi_amiberry_configurations.jpg" width="50%" alt="Amiberry configurations" />](screenshots/hstwb_rpi_amiberry_configurations.jpg)
@@ -74,15 +74,15 @@ After build of HstWB Installer image is complete, configure autostart of HstWB I
 5. Enter `autostart` in name and click `Save`.
    - Amiberry
 
-   [<img src="screenshots/hstwb_rpi_amiberry_configurations.jpg" width="50%" alt="Amiberry configurations" />](screenshots/hstwb_rpi_amiberry_configurations.jpg)
+   [<img src="screenshots/hstwb_rpi_amiberry_autostart.jpg" width="50%" alt="Amiberry autostart" />](screenshots/hstwb_rpi_amiberry_autostart.jpg)
 
    - UAE4ARM
    
-   [<img src="screenshots/hstwb_rpi_uae4arm_configurations.jpg" width="50%" alt="UAE4ARM configurations" />](screenshots/hstwb_rpi_uae4arm_configurations.jpg)
+   [<img src="screenshots/hstwb_rpi_uae4arm_autostart.jpg" width="50%" alt="UAE4ARM autostart" />](screenshots/hstwb_rpi_uae4arm_autostart.jpg)
 
 6. Click `Quit` to exit Amiga emulator.
 
-Run Amiga emulator will now automatically start `autostart.uae` configuration.
+Run Amiga emulator will now automatically start `autostart` configuration.
 
 ## Configure run Amiga emulator at boot
 
