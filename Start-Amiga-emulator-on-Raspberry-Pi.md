@@ -22,13 +22,13 @@ Start building HstWB Installer image with following steps:
 5. Select configurations in Amiga emulator.
    - Amiberry
 
-   [<img src="screenshots/hstwb_rpi_amiberry_configurations.jpg" width="50%" alt="Amiberry configurations" />](screenshots/hstwb_rpi_amiberry_configurations.jpg)
+   [<img src="screenshots/hstwb_rpi_amiberry_start.jpg" width="50%" alt="Amiberry start" />](screenshots/hstwb_rpi_amiberry_start.jpg)
 
    - UAE4ARM
 
-   [<img src="screenshots/hstwb_rpi_uae4arm_configurations.jpg" width="50%" alt="UAE4ARM configurations" />](screenshots/hstwb_rpi_uae4arm_configurations.jpg)
+   [<img src="screenshots/hstwb_rpi_uae4arm_start.jpg" width="50%" alt="UAE4ARM start" />](screenshots/hstwb_rpi_uae4arm_configurations.jpg)
 
-6. Double-click `hstwb-build-030-jit` to start building HstWB Installer image.
+6. Double-click `hstwb-build-030-jit` configuration to start building HstWB Installer image.
    - Amiberry
 
    [<img src="screenshots/hstwb_rpi_amiberry_configurations.jpg" width="50%" alt="Amiberry configurations" />](screenshots/hstwb_rpi_amiberry_configurations.jpg)
@@ -62,7 +62,7 @@ After build of HstWB Installer image is complete, configure autostart of HstWB I
 
    [<img src="screenshots/hstwb_rpi_uae4arm_start.jpg" width="50%" alt="UAE4ARM start" />](screenshots/hstwb_rpi_uae4arm_configurations.jpg)
 
-4. Click `hstwb-run-030-jit` and click `Load`.
+4. Click `hstwb-run-030-jit` configuration and click `Load`.
    - Amiberry
    
    [<img src="screenshots/hstwb_rpi_amiberry_configurations.jpg" width="50%" alt="Amiberry configurations" />](screenshots/hstwb_rpi_amiberry_configurations.jpg)
