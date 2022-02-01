@@ -7,7 +7,7 @@ Run build install entries script on macOS with following steps:
 
 [<img src="screenshots/macos_build_install_entries_navigate.png" width="75%" alt="Navigate to WHDLoad Packs" />](screenshots/macos_build_install_entries_navigate.png)
 
-2. Right `WHDLoad Packs` directory and select `New Terminal at Folder`.
+2. Right click `WHDLoad Packs` directory and select `New Terminal at Folder`.
 
 [<img src="screenshots/macos_build_install_entries_new_terminal.png" width="75%" alt="New terminal" />](screenshots/macos_build_install_entries_new_terminal.png)
 
@@ -24,7 +24,7 @@ Run build install entries script on macOS with following steps:
 
 [<img src="screenshots/macos_build_install_entries_python3_license.png" width="75%" alt="Agree command line developer tools license agreement" />](screenshots/macos_build_install_entries_python3_license.png)
 
-6. Wait for install command line developer tools to install.
+6. Wait for command line developer tools to install.
 
 [<img src="screenshots/macos_build_install_entries_python3_installing.png" width="75%" alt="Installing command line developer tools" />](screenshots/macos_build_install_entries_python3_installing.png)
 
@@ -32,7 +32,7 @@ Run build install entries script on macOS with following steps:
 
 [<img src="screenshots/macos_build_install_entries_python3_installed.png" width="75%" alt="Command line developer tools is installed" />](screenshots/macos_build_install_entries_python3_installed.png)
 
-8. Type `python3 build_install_entries.py .` and press enter to run build install entries script.
+8. Type `python3 build_install_entries.py .` again and press enter to run build install entries script.
 
 [<img src="screenshots/macos_build_install_entries_python3_run.png" width="75%" alt="Run build install entries script" />](screenshots/macos_build_install_entries_python3_run.png)
 
