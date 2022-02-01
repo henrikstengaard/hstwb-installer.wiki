@@ -45,6 +45,7 @@
 * Preparation
   * [Prepare Amiga OS and Kickstart](Prepare-Amiga-OS-and-Kickstart)
   * [Prepare WHDLoad Packs](Prepare-WHDLoad-Packs)
+  * [Run build install entries on macOS](Run-build-install-entries-on-macOS)
 
 ## Raspberry Pi
 * [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi)
