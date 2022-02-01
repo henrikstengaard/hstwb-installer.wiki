@@ -1,5 +1,16 @@
 ## FAQ
 
+**Question: UAE4ARM Amiga emulator shows a black screen when I start it?**
+
+Answer:
+
+UAE4ARM Amiga emulator installed on Raspberry Pi OS Lite requires Fake KMS video driver is enabled otherwise it will show a black screen.
+See [Amiga emulators for Raspberry Pi](Amiga-emulators-for-Raspberry-Pi) for steps to enable Fake KMS video driver.
+
+Raspberry Pi 400 and 4 have 2 HDMI ports, try switching HDMI cable between the 2 ports. This might require rebooting the Raspberry Pi.
+
+---
+
 **Question: Amiga emulator doesn't play any sound when playing a game, demo or music?**
 
 Answer:
