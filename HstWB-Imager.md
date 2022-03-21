@@ -1,0 +1,38 @@
+HstWB Imager is an imaging tool to read and write raw disk images to and from physical drives with support for Amiga rigid disk block (RDSK, partition table used by Amiga computers).
+
+This is useful for creating images on modern computers and write them to physical drives such as hard disks, SSD, CF- and MicroSD-cards or creating images of physical drives for backup or tweaking with Amiga emulators much faster than real Amiga hardware.
+
+## Installation
+
+### Windows
+
+Install HstWB Imager for Windows with following steps:
+
+1. Download HstWB Imager Windows x64 setup .exe from https://github.com/henrikstengaard/hstwb-installer/releases.
+2. Double-click downloaded HstWB Imager macOS setup .exe in Windows Explorer.
+3. First time HstWB Imager started, SmartProtect will prevent it from starting as it's downloaded from web and not signed.
+4. Click "More info".
+5. Click "Run anyway".
+
+HstWB Imager for Windows is now starting and ready to use.
+
+A portable version is also available for Windows, which can be started without installing HstWB Imager.
+
+### macOS
+
+Install HstWB Imager for macOS with following steps:
+
+1. Download HstWB Imager macOS x64 .dmg from https://github.com/henrikstengaard/hstwb-installer/releases.
+2. Double-click downloaded HstWB Imager macOS .dmg in Finder, Downloads.
+3. Drag HstWB Imager to Applications.
+4. Double-click HstWB Imager in Applications to start HstWB Imager.
+5. First time HstWB Imager started, Security & Privacy will prevent it from starting as it's downloaded from web and not signed.
+6. Open Settings, Security & Privacy, General and click "Open anyway" to start HstWB Imager.
+
+HstWB Imager for macOS is now starting and ready to use.
+
+### Linux - Ubuntu with Desktop
+
+Install HstWB Imager for Linux with following steps:
+
+1. Download HstWB Imager Linux x64 .AppImage from https://github.com/henrikstengaard/hstwb-installer/releases.
