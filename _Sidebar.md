@@ -7,6 +7,12 @@
 * [Requirements](Requirements)
 * [Installation](Installation)
 
+## HstWB Imager
+* [Introduction](HstWB-Imager)
+* [Features](HstWB-Imager-Features)
+* [License](License)
+* [Install](Install-HstWB-Imager)
+
 ## Quickstarts
 * [How to use HstWB Installer](How-to-use-HstWB-Installer)
 * [Install new image](Install-new-image)
