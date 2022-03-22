@@ -37,8 +37,11 @@ Install HstWB Imager for macOS with following steps:
 2. Double-click downloaded HstWB Imager macOS .dmg in Finder, Downloads.
 3. Drag HstWB Imager to Applications.
 4. Double-click HstWB Imager in Applications to start HstWB Imager.
-5. First time HstWB Imager started, Security & Privacy will prevent it from starting as it's downloaded from web and not signed.
-6. Open Settings, Security & Privacy, General and click "Open anyway" to start HstWB Imager.
+5. First time HstWB Imager is started a warning will popup saying it's be opened because the developer cannot be verified.
+6. Click "Cancel".
+7. Open System Preferences, Security & Privacy, General and click "Open Anyway".
+8. A warning will popup if you are sure you want to open HstWB Imager.
+9. Click "Open" to start HstWB Imager.
 
 HstWB Imager for macOS is now starting and ready to use.
 
