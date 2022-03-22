@@ -29,7 +29,7 @@ Install HstWB Imager for macOS 64-bit with following steps:
 
 HstWB Imager for macOS 64-bit is now starting and ready to use.
 
-### Linux 64-bit - Ubuntu with desktop
+## Linux 64-bit - Ubuntu with desktop
 
 Install HstWB Imager for Linux 64-bit with following steps:
 
@@ -38,15 +38,4 @@ Install HstWB Imager for Linux 64-bit with following steps:
 3. Type `sudo dpkg -i ~/Downloads/hstwb-imager_v0.9.1293-69cb320_linux_x64.deb` and press enter to install HstWB Imager debian package. Note path to .deb might be different depending on release downloaded and path to downloads.
 4. Open HstWB Imager in show applications.
 
-HstWB Imager for Linux is now starting and ready to use.
-
-### Linux ARM 64-bit - Raspberry Pi OS with desktop
-
-Install HstWB Imager for Linux 64-bit with following steps:
-
-1. Download HstWB Imager Linux arm64 .deb from https://github.com/henrikstengaard/hstwb-installer/releases.
-2. Open Terminal.
-3. Type `sudo dpkg -i ~/Downloads/hstwb-imager_v0.9.1293-69cb320_linux_x64.deb` and press enter to install HstWB Imager debian package. Note path to .deb might be different depending on release downloaded and path to downloads.
-4. Open HstWB Imager in show applications.
-
-HstWB Imager for Linux ARM 64-bit is now starting and ready to use.
+HstWB Imager for 64-bit Linux is now starting and ready to use.
