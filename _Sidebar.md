@@ -11,7 +11,7 @@
 * [Introduction](HstWB-Imager)
 * [Features](HstWB-Imager-Features)
 * [License](License)
-* [Install](Install-HstWB-Imager)
+* [Installation](Install-HstWB-Imager)
 
 ## Quickstarts
 * [How to use HstWB Installer](How-to-use-HstWB-Installer)
