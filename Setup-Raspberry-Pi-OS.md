@@ -1,6 +1,8 @@
+Setup Raspberry Pi OS for installation of HstWB Installer.
+
 ## Network
 
-Configure network LAN or WiFi connection to install updates and HstWB Installer.
+Configure network LAN or WiFi connection to install software and updates.
 
 ### LAN
 
@@ -133,17 +135,17 @@ Update Raspberry Pi OS Software Configuration Tool to latest version with follow
 
 ## Update package lists
 
-To installing software on Raspberry Pi OS it's recommended to download the latest package lists from the repositories and "updates" them to get information on the newest versions of packages and their dependencies.
+To installing software on Raspberry Pi OS it's recommended to download the latest package lists from the repositories and updates them to get information on the newest versions of packages and their dependencies.
 
 Update package lists with following command:
-1. Run `sudo apt-get update`.
-   - Wait a few seconds for package lists to be updated.
+1. Run `sudo apt update`.
 
 [<img src="screenshots/raspberry_pi_os_10_apt-get_update.png" width="50%" alt="Update package lists" />](screenshots/raspberry_pi_os_10_apt-get_update.png)
 
 ## Update Raspberry Pi OS
 
 Update Raspberry Pi OS to latest version with following command:
-1. Run `sudo apt dist-upgrade` to start upgrading Raspberry Pi OS.
-   - Wait a few seconds for package lists to be updated.
-2. Run `sudo apt clean` to remove files downloaded and used for upgrading.
+1. Run `sudo apt update` to update package lists.
+2. Run `sudo apt dist-upgrade` to start upgrading Raspberry Pi OS.
+3. Run `sudo apt clean` to remove files downloaded and used for upgrading.
+4. Run `sudo reboot` to reboot Raspberry Pi OS.
