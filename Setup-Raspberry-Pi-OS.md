@@ -1,4 +1,4 @@
-.## Network
+## Network
 
 Configure network LAN or WiFi connection to install updates and HstWB Installer.
 
@@ -140,3 +140,10 @@ Update package lists with following command:
    - Wait a few seconds for package lists to be updated.
 
 [<img src="screenshots/raspberry_pi_os_10_apt-get_update.png" width="50%" alt="Update package lists" />](screenshots/raspberry_pi_os_10_apt-get_update.png)
+
+## Update Raspberry Pi OS
+
+Update Raspberry Pi OS to latest version with following command:
+1. Run `sudo apt dist-upgrade` to start upgrading Raspberry Pi OS.
+   - Wait a few seconds for package lists to be updated.
+2. Run `sudo apt clean` to remove files downloaded and used for upgrading.
