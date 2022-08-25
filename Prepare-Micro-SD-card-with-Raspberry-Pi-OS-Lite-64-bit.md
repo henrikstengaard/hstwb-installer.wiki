@@ -2,7 +2,7 @@ This page describes how to download and install Raspberry Pi Imager and how to p
 
 ## Requirements
 
-Raspberry Pi OS Lite (64-bit) requires following Raspberry Pi models:
+Raspberry Pi OS Lite (64-bit) is compatible with following Raspberry Pi models:
 - 3B.
 - 3B+.
 - 3A+.
