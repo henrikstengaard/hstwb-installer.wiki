@@ -16,15 +16,15 @@ Download and install Raspberyr Pi Imager with following steps:
 
 [<img src="screenshots/raspberry_pi_imager_2.png" width="50%" alt="Main menu" />](screenshots/raspberry_pi_imager_2.png)
 
-2. Click "CHOOSE OS".
+2. Click on "CHOOSE OS".
 
 [<img src="screenshots/raspberry_pi_imager_3.png" width="50%" alt="Choose OS" />](screenshots/raspberry_pi_imager_3.png)
 
-3. Click "Raspberry Pi OS (other)".
+3. Click on "Raspberry Pi OS (other)".
 
 [<img src="screenshots/raspberry_pi_imager_4.png" width="50%" alt="Choose Raspberry Pi OS" />](screenshots/raspberry_pi_imager_4.png)
 
-4. Click "Raspberry Pi OS Lite (32-bit)".
+4. Scroll down in list and click on "Raspberry Pi OS Lite (64-bit)".
 
 [<img src="screenshots/raspberry_pi_imager_5.png" width="50%" alt="Choose Raspberry Pi OS Lite" />](screenshots/raspberry_pi_imager_5.png)
 
