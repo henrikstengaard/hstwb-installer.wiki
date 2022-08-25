@@ -14,35 +14,38 @@ Download and install Raspberry Pi Imager with following steps:
 
 1. Start Raspberry Pi Imager
 
-[<img src="screenshots/raspberry_pi_imager_main.png" width="50%" alt="Main menu" />](screenshots/raspberry_pi_imager_2.png)
+[<img src="screenshots/raspberry_pi_imager_main.png" width="50%" alt="Main menu" />](screenshots/raspberry_pi_imager_main.png)
 
 2. Click on "CHOOSE OS".
 
-[<img src="screenshots/raspberry_pi_imager_os.png" width="50%" alt="Choose OS" />](screenshots/raspberry_pi_imager_3.png)
+[<img src="screenshots/raspberry_pi_imager_os.png" width="50%" alt="Choose OS" />](screenshots/raspberry_pi_imager_os.png)
 
 3. Click on "Raspberry Pi OS (other)".
 
-[<img src="screenshots/raspberry_pi_imager_os_other.png" width="50%" alt="Choose Raspberry Pi OS" />](screenshots/raspberry_pi_imager_4.png)
+[<img src="screenshots/raspberry_pi_imager_os_other.png" width="50%" alt="Choose Raspberry Pi OS" />](screenshots/raspberry_pi_imager_os_other.png)
 
 4. Scroll down in list and click on "Raspberry Pi OS Lite (64-bit)".
 
-[<img src="screenshots/raspberry_pi_imager_5.png" width="50%" alt="Choose Raspberry Pi OS Lite" />](screenshots/raspberry_pi_imager_5.png)
+[<img src="screenshots/raspberry_pi_imager_os_other_64-bit.png" width="50%" alt="Choose Raspberry Pi OS Lite (64-bit)" />](screenshots/raspberry_pi_imager_os_other_64-bit.png)
 
 5. Click "CHOOSE STORAGE".
 
-[<img src="screenshots/raspberry_pi_imager_6.png" width="50%" alt="Choose storage" />](screenshots/raspberry_pi_imager_6.png)
+[<img src="screenshots/raspberry_pi_imager_main_64-bit.png" width="50%" alt="Ready to write" />](screenshots/raspberry_pi_imager_main_64-bit.png)
 
 6. Click storage device.
 
-[<img src="screenshots/raspberry_pi_imager_7.png" width="50%" alt="Ready to write" />](screenshots/raspberry_pi_imager_7.png)
+[<img src="screenshots/raspberry_pi_imager_storage.png" width="50%" alt="Choose storage" />](screenshots/raspberry_pi_imager_storage.png)
 
-7. Click "Write" to start writing Raspberry Pi Lite OS to storage device.
+7. Click "Write" to start writing Raspberry Pi Lite OS (64-bit) to storage device.
 
-[<img src="screenshots/raspberry_pi_imager_8.png" width="50%" alt="Erase warning" />](screenshots/raspberry_pi_imager_8.png)
+[<img src="screenshots/raspberry_pi_imager_main_64-bit_write.png" width="50%" alt="Choose storage" />](screenshots/raspberry_pi_imager_main_64-bit_write.png)
 
 8. Click "YES" to continue.
 
-[<img src="screenshots/raspberry_pi_imager_9.png" width="50%" alt="Writing Raspberry Pi OS Lite" />](screenshots/raspberry_pi_imager_9.png)
+[<img src="screenshots/raspberry_pi_imager_write_confirm.png" width="50%" alt="Erase warning" />](screenshots/raspberry_pi_imager_write_confirm.png)
+
+
+[<img src="screenshots/raspberry_pi_imager_writing_64-bit.png" width="50%" alt="Writing Raspberry Pi OS Lite (64-bit)" />](screenshots/raspberry_pi_imager_writing_64-bit.png)
 
 9. Wait for Raspberry Pi Imager to finish writing.
 10. Eject storage device.
