@@ -2,16 +2,8 @@ This page describes how to download and install Raspberry Pi Imager and how to p
 
 ## Requirements
 
-Raspberry Pi OS Lite (32-bit) requires following Raspberry Pi models:
-- 3B.
-- 3B+.
-- 3A+.
-- 4.
-- 400.
-- CM3.
-- CM3+.
-- CM4.
-- Zero 2 W.
+Raspberry Pi OS Lite (32-bit) is compatible with following Raspberry Pi models:
+- All Raspberry Pi models.
 
 ## Install Raspberry Pi Imager
 
