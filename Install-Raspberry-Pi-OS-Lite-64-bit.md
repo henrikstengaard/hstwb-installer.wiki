@@ -1,4 +1,4 @@
-.Prepare Raspberry Pi OS by writing to storage device (Micro-SD) using method described below.
+Prepare Raspberry Pi OS by writing to storage device (Micro-SD) using method described below.
 
 ## Raspberry Pi Imager
 
@@ -6,23 +6,23 @@ Download and install Raspberry Pi Imager with following steps:
 
 1. Open https://www.raspberrypi.com/software/ in browser.
 
-[<img src="screenshots/raspberry_pi_imager_1.png" width="50%" alt="Download Raspberry Pi Imager" />](screenshots/raspberry_pi_imager_1.png)
+[<img src="screenshots/raspberry_pi_imager_download.png" width="50%" alt="Download Raspberry Pi Imager" />](screenshots/raspberry_pi_imager_1.png)
 
 2. Download and install Raspberry Pi Imager for your operating system: Windows, macOS or Linux.
 
-Download and install Raspberyr Pi Imager with following steps:
+Download and install Raspberry Pi Imager with following steps:
 
 1. Start Raspberry Pi Imager
 
-[<img src="screenshots/raspberry_pi_imager_2.png" width="50%" alt="Main menu" />](screenshots/raspberry_pi_imager_2.png)
+[<img src="screenshots/raspberry_pi_imager_main.png" width="50%" alt="Main menu" />](screenshots/raspberry_pi_imager_2.png)
 
 2. Click on "CHOOSE OS".
 
-[<img src="screenshots/raspberry_pi_imager_3.png" width="50%" alt="Choose OS" />](screenshots/raspberry_pi_imager_3.png)
+[<img src="screenshots/raspberry_pi_imager_os.png" width="50%" alt="Choose OS" />](screenshots/raspberry_pi_imager_3.png)
 
 3. Click on "Raspberry Pi OS (other)".
 
-[<img src="screenshots/raspberry_pi_imager_4.png" width="50%" alt="Choose Raspberry Pi OS" />](screenshots/raspberry_pi_imager_4.png)
+[<img src="screenshots/raspberry_pi_imager_os_other.png" width="50%" alt="Choose Raspberry Pi OS" />](screenshots/raspberry_pi_imager_4.png)
 
 4. Scroll down in list and click on "Raspberry Pi OS Lite (64-bit)".
 
