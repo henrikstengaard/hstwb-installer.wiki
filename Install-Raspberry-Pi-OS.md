@@ -1,3 +1,9 @@
+Install Raspberry Pi OS with following steps:
+1. Prepare Micro-SD card with Raspberry Pi OS:
+   - [Prepare Micro SD card with Raspberry Pi OS Lite 64 bit](#Prepare-Micro-SD-card-with-Raspberry-Pi-OS-Lite-64-bit).
+   - [Prepare Micro SD card with Raspberry Pi OS Lite 32 bit](#Prepare-Micro-SD-card-with-Raspberry-Pi-OS-Lite-32-bit).
+2. [Boot and setup Raspberry Pi OS](#Boot-and-setup-Raspberry-Pi-OS).
+
 Prepare Raspberry Pi OS by writing to storage device (Micro-SD) using method described below.
 
 ## Raspberry Pi Imager
