@@ -3,15 +3,15 @@ This page describes how to download and install Raspberry Pi Imager and how to p
 ## Requirements
 
 Raspberry Pi OS Lite (64-bit) is compatible with following Raspberry Pi models:
-- 3B.
-- 3B+.
-- 3A+.
-- 4.
-- 400.
-- CM3.
-- CM3+.
-- CM4.
-- Zero 2 W.
+- Raspberry Pi 3B.
+- Raspberry Pi 3B+.
+- Raspberry Pi 3A+.
+- Raspberry Pi 4.
+- Raspberry Pi 400.
+- Raspberry Pi CM3.
+- Raspberry Pi CM3+.
+- Raspberry Pi CM4.
+- Raspberry Pi Zero 2 W.
 
 ## Install Raspberry Pi Imager
 
