@@ -1,4 +1,4 @@
-Setup Raspberry Pi OS for installation of HstWB Installer.
+This page describes how to boot and setup Raspberry Pi OS Lite.
 
 ## Network
 
